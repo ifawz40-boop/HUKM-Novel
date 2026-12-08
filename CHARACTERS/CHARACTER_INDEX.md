@@ -2,13 +2,13 @@
 
 **الحالة:** `FOUNDATIONAL` | **آخر تحديث:** `2026-12-08`
 
-## المستوى A — الشخصيات المحورية (6)
-1. **بن فيلمار** — البطل (`PROTAGONIST/BEN_FILMAR_DEEP_PROFILE.md`)
-2. **سارا فيلمار** — مديرة الإنتاج والبوصلة العملية (`CORE_CAST/CORE_ALLIES_DEEP_PROFILES.md`)
-3. **كيران** — القائد الميداني والبوصلة الأخلاقية (`CORE_CAST/CORE_ALLIES_DEEP_PROFILES.md`)
-4. **أوريان** — سيد الاستخبارات (`CORE_CAST/CORE_ALLIES_DEEP_PROFILES.md`)
-5. **لين** — الشريكة الاقتصادية والتفاوضية (`CORE_CAST/CORE_ALLIES_DEEP_PROFILES.md`)
-6. **إلينا** — الشريكة المعرفية (`CORE_CAST/CORE_ALLIES_DEEP_PROFILES.md`)
+## المستوى A — الشخصيات المحورية (6 — ملفات فردية شاملة)
+1. **بن فيلمار** — البطل ([BEN_FILMAR_DEEP_PROFILE.md](PROTAGONIST/BEN_FILMAR_DEEP_PROFILE.md))
+2. **سارا فيلمار** — مديرة الإنتاج والبوصلة العملية ([SARA_FILMAR.md](CORE_CAST/SARA_FILMAR.md))
+3. **كيران** — القائد الميداني والبوصلة الأخلاقية ([KIRAN.md](CORE_CAST/KIRAN.md))
+4. **أوريان** — سيد الاستخبارات ([ORIAN.md](CORE_CAST/ORIAN.md))
+5. **لين** — الشريكة الاقتصادية والتفاوضية ([LIN.md](CORE_CAST/LIN.md))
+6. **إلينا** — الشريكة المعرفية ([ELENA.md](CORE_CAST/ELENA.md))
 
 ## المستوى B — الشخصيات الرئيسية المساندة والخصوم الكبار (16)
 - **العائلة والتاريخ:** مارثا فيلمار، الجد جوليان فيلمار، دارين فيلمار (والد بن).
