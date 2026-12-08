@@ -26,5 +26,5 @@
 - متزامن مع [PROJECT/CONTINUE_HERE.md](PROJECT/CONTINUE_HERE.md).
 
 ## الخطوة التالية
-1. **الموسوعة الروائية الشاملة (Phases 0–10):** اكتملت بالكامل ومفهرسة في [PROJECT/MASTER_ROADMAP.md](PROJECT/MASTER_ROADMAP.md) (العالم، نظام القوة، 56 شخصية، 17 مؤسسة، الإمبراطورية، العلوم والاقتصاد، والمخطط المطابَق للفصول `1–5`).
-2. **استكمال الكتابة الإبداعية لـ «لعنة فيلمار»:** البدء بكتابة الفصول `006.md` – `020.md` لإتمام الأرك الأول وفق [STORY/MASTER_OUTLINE.md](STORY/MASTER_OUTLINE.md) وسجل البذور [SEEDS_REGISTRY.md](STORY/SEEDS_AND_ECHOES/SEEDS_REGISTRY.md).
+1. **الجاهزية الإنتاجية الشاملة (`PRODUCTION READY`):** اكتملت جميع المراحل (`0–14`)، وحُسمت `C-030` و`C-033`. المرجع التشغيلي الموحد: [PROJECT/FINAL_PRODUCTION_BLUEPRINT.md](PROJECT/FINAL_PRODUCTION_BLUEPRINT.md).
+2. **بدء الإنتاج الروائي:** كتابة `STORY/CHAPTERS/006.md` («تاجرة كاليبرا») وفق [FIRST_20_CHAPTERS_DETAILED.md](STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md) و[WRITING_BIBLE.md](STORY/WRITING_BIBLE.md) وتحديث [CONTINUITY_DATABASE.md](STORY/CONTINUITY/CONTINUITY_DATABASE.md) بعد كل فصل.

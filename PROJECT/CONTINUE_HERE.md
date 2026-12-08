@@ -18,9 +18,9 @@
 - **الدليل الرئيسي:** [00_RESEARCH_MASTER_INDEX.md](../REFERENCE_ANALYSIS/LORD_OF_TRUTH/00_RESEARCH_MASTER_INDEX.md)
 - **سجل التقدم النهائي:** [RESEARCH_PROGRESS.md](../REFERENCE_ANALYSIS/LORD_OF_TRUTH/RESEARCH_PROGRESS.md) (`27 / 27` دفعة مكتملة حتى ف`2605` + [15_FINAL_RESEARCH_SYNTHESIS.md](../REFERENCE_ANALYSIS/LORD_OF_TRUTH/15_FINAL_RESEARCH_SYNTHESIS.md)).
 - **اعتماد القرارات في Canon:** تم اعتماد `C-015` – `C-032` وإصلاح `C-009` و`C-012` و`C-013` في [CANON/DECISIONS.md](../CANON/DECISIONS.md).
-- **الموسوعة الروائية الشاملة (Phases 0–10 مكتملة):** بُنيت موسوعة العالم (`WORLD/`), نظام القوة (`POWER_SYSTEM/`), `56` شخصية مصنفة A/B/C/D وشبكة علاقاتها (`CHARACTERS/`), `17` مؤسسة وفصيلًا (`FACTIONS/`), معمار الإمبراطورية والحوكمة (`EMPIRE/`), العلوم والاقتصاد (`TECHNOLOGY/`), ومواءمة المخطط السردي مع الفصول `1–5` (`STORY/`). انظر [MASTER_ROADMAP.md](MASTER_ROADMAP.md).
+- **الجاهزية الإنتاجية الشاملة (`PRODUCTION READY` — Phases 0–14 مكتملة):** حُسمت `C-030` و`C-033`، أُصلحت جميع التناقضات (`FINAL_ARCHITECTURE_AUDIT.md`)، واجتاز المشروع 6 اختبارات محاكاة (`SIMULATION_AND_STRESS_TESTS.md`). المرجع الموحّد للإنتاج: [FINAL_PRODUCTION_BLUEPRINT.md](FINAL_PRODUCTION_BLUEPRINT.md).
 
 ---
 
 ## 3. نقطة الاستكمال الدقيقة
-- البدء في كتابة الفصل السادس (`STORY/CHAPTERS/006.md`) وما يليه لإتمام الأرك الأول (`6–20`) وفق [STORY/MASTER_OUTLINE.md](../STORY/MASTER_OUTLINE.md) وسجل البذور في [SEEDS_REGISTRY.md](../STORY/SEEDS_AND_ECHOES/SEEDS_REGISTRY.md)، مع إبقاء `OPEN-01` (`C-030`) و`OPEN-02` (`C-031`) مفتوحين للمراحل القادمة.
+- **البدء الفوري بكتابة `STORY/CHAPTERS/006.md` («تاجرة كاليبرا»)** باتباع [FINAL_PRODUCTION_BLUEPRINT.md](FINAL_PRODUCTION_BLUEPRINT.md) و[FIRST_20_CHAPTERS_DETAILED.md](../STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md) و[WRITING_BIBLE.md](../STORY/WRITING_BIBLE.md)، وتحديث [CONTINUITY_DATABASE.md](../STORY/CONTINUITY/CONTINUITY_DATABASE.md) بعد كل فصل.
