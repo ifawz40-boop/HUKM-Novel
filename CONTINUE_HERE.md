@@ -1,15 +1,14 @@
 # نقطة استكمال العمل — CONTINUE HERE
 
-**الحالة الحالية للمشروع:** **الموسوعة وبنية الإنتاج الروائي مكتملة ومُدقَّقة ومُطوَّرة (`Production Ready + 10-Pillar Upgrade + Multi-Species C-034`)** — شاملة مراجعة `100%` من الدفعات المفحوصة (`001–027` + `+200` فصل `1405–2588`)، وتطبيق الترقيات المؤسسية والاقتصادية والقتالية والأسلوبية عبر جميع ركائز الرواية، مع `6` أجناس ذكية غير بشرية داخل النطاق و`3` خارجية.  
-**الخطوة التنفيذية القادمة عند طلب الكتابة:** استكمال كتابة الفصول بدءًا من **`STORY/CHAPTERS/007.md`** فصاعدًا (لم تُكتب فصول بعد `006.md`).
+**الحالة الحالية للمشروع:** **مرحلة التأسيس مُغلقة ومُثبَّتة — جاهز لإنتاج الرواية (`Production Ready + Locked Foundation + Approved Naming Registry`)** — اكتملت بنية العالم والـ`Canon` (`C-001`–`C-034`)، واعتُمد السجل المركزي للأسماء ([MASTER_NAMING_REGISTRY.md](PROJECT/MASTER_NAMING_REGISTRY.md))، واكتملت الفصول `001.md–007.md`؛ ولا توجد أي مشكلات تأسيسية تمنع إنتاج الأركات. أي تفاصيل غير محسومة (`OPEN-01/02`) تُطوَّر لاحقًا أثناء الكتابة دون تعارض مع الـ`Canon`.
 
-## أهم الملفات المحدثة والمضافة في هذه المرحلة
-1. **الخطة التطويرية الشاملة والمراجعة الكاملة لمدونة الفحص (10 ركائز):** [COMPREHENSIVE_UPGRADE_MASTERPLAN.md](PROJECT/COMPREHENSIVE_UPGRADE_MASTERPLAN.md) — مع تنفيذ فوري في [ECONOMY_SYSTEM.md](TECHNOLOGY/ECONOMY_SYSTEM.md)، [FAST_PATHS_AND_TRADEOFFS.md](POWER_SYSTEM/LIMITATIONS/FAST_PATHS_AND_TRADEOFFS.md)، [SUNAN_AND_CONSCIOUSNESS_LAWS.md](POWER_SYSTEM/PHILOSOPHY/SUNAN_AND_CONSCIOUSNESS_LAWS.md)، [CALIBRATION_AND_ARTIFACTS.md](POWER_SYSTEM/CALIBRATION_AND_ARTIFACTS.md)، [CIVILIZATION_AND_GOVERNANCE.md](EMPIRE/CIVILIZATION_AND_GOVERNANCE.md)، [MILITARY_DOCTRINE_AND_WARFARE.md](EMPIRE/MILITARY_DOCTRINE_AND_WARFARE.md)، و[WRITING_BIBLE.md](STORY/WRITING_BIBLE.md).
-2. **موسوعة الأجناس الذكية غير البشرية (`C-034`):** [NON_HUMAN_SPECIES_BIBLE.md](WORLD/CIVILIZATIONS/NON_HUMAN_SPECIES_BIBLE.md) (مع تحديث الأطلسات الكوكبية و`01–03_INSTITUTIONS.md` و`02–03_POWERS.md`).
-3. **تحليل الـ 200 فصل العشوائي الإضافي (`1405–2588`):** [EXTRA_200_CHAPTERS_1401-2600_ANALYSIS.md](REFERENCE_ANALYSIS/LORD_OF_TRUTH/BATCHES/EXTRA_200_CHAPTERS_1401-2600_ANALYSIS.md).
-4. **المرجع الشامل للعقبات والخيانات والمصائر ودورة حياة المنظمات الـ 47+:** [FATE_ALLIANCES_BETRAYALS_AND_LIFECYCLE.md](STORY/ARC_OUTLINE/FATE_ALLIANCES_BETRAYALS_AND_LIFECYCLE.md) وسجل البذور (`S-01`–`S-25`): [SEEDS_REGISTRY.md](STORY/SEEDS_AND_ECHOES/SEEDS_REGISTRY.md).
-5. **مخطط الإنتاج والتحقق النهائي (`18-Step QA`):** [FINAL_PRODUCTION_BLUEPRINT.md](PROJECT/FINAL_PRODUCTION_BLUEPRINT.md) | [FINAL_UNIVERSE_VERIFICATION.md](PROJECT/FINAL_UNIVERSE_VERIFICATION.md) | [CONTINUE_HERE.md](PROJECT/CONTINUE_HERE.md).
+**الأرك التالي وهدف الإنتاج المباشر:** إتمام **الأرك الأول: «الصدأ وسوق الظل» (`الفصول 008–020`)** بدءًا من **`STORY/CHAPTERS/008.md`** فصاعدًا فور الموافقة.
+
+## أهم الملفات المرجعية والإنتاجية المعتمدة
+1. **السجل المركزي للأسماء وتدقيقها النهائي:** [MASTER_NAMING_REGISTRY.md](PROJECT/MASTER_NAMING_REGISTRY.md) | [NAMING_AND_TERMINOLOGY_AUDIT.md](PROJECT/NAMING_AND_TERMINOLOGY_AUDIT.md).
+2. **خطة التطوير الشاملة (10 ركائز) ومخطط الإنتاج (`18-Step QA`):** [COMPREHENSIVE_UPGRADE_MASTERPLAN.md](PROJECT/COMPREHENSIVE_UPGRADE_MASTERPLAN.md) | [FINAL_PRODUCTION_BLUEPRINT.md](PROJECT/FINAL_PRODUCTION_BLUEPRINT.md) | [CONTINUE_HERE.md](PROJECT/CONTINUE_HERE.md).
+3. **مخطط الأرك الأول (`008–020`) والمصائر والبذور (`S-01`–`S-26`):** [FIRST_20_CHAPTERS_DETAILED.md](STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md) | [FATE_ALLIANCES_BETRAYALS_AND_LIFECYCLE.md](STORY/ARC_OUTLINE/FATE_ALLIANCES_BETRAYALS_AND_LIFECYCLE.md) | [SEEDS_REGISTRY.md](STORY/SEEDS_AND_ECHOES/SEEDS_REGISTRY.md).
 
 ## نقطة القصة الحية (`CONTINUITY_DATABASE`)
-- **آخر فصل مكتوب:** الفصل `6` ([006.md](STORY/CHAPTERS/006.md)).
-- **الحالة المادية لبن فيلمار:** اليوم الخامس على كوكب سيرس (مستعمرة بشرية معزولة ديموغرافيًا)، بحوزته `130` فضية، متبقي `4` أيام على اختبار أكاديمية أركس، والهدف التالي هو لقاء **لين** وتفعيل بذرة `S-07` وتجنيد **أوريان**.
+- **الفصول المكتوبة حاليًا:** `001.md` – `007.md` ([007.md](STORY/CHAPTERS/007.md)).
+- **الحالة المادية لبن فيلمار:** منتصف ليل اليوم الخامس / قبيل فجر اليوم السادس على سيرس؛ بحوزته **`78` فضية** (+`40` في الكوخ مع سارا = `118` فضية)؛ متبقي `4` أيام على اختبار أكاديمية أركس؛ أبرم شراكة تجريبية `3` أيام مع **أوريان** وكشف فخ **دمغة النقابة الأسبوعية** لبرين وفالدور، ويسرع للكوخ لإنجاز `15` ختماً للين وحماية سارا ومارثا من استطلاع **عصابة الرافعة**.
