@@ -27,4 +27,4 @@
 
 ## الخطوة التالية
 1. **الجاهزية الإنتاجية الشاملة (`PRODUCTION READY`):** اكتملت جميع المراحل (`0–14`)، وحُسمت `C-030` و`C-033`. المرجع التشغيلي الموحد: [PROJECT/FINAL_PRODUCTION_BLUEPRINT.md](PROJECT/FINAL_PRODUCTION_BLUEPRINT.md).
-2. **بدء الإنتاج الروائي:** كتابة `STORY/CHAPTERS/006.md` («تاجرة كاليبرا») وفق [FIRST_20_CHAPTERS_DETAILED.md](STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md) و[WRITING_BIBLE.md](STORY/WRITING_BIBLE.md) وتحديث [CONTINUITY_DATABASE.md](STORY/CONTINUITY/CONTINUITY_DATABASE.md) بعد كل فصل.
+2. **الإنتاج الروائي الجاري:** اكتمل **`STORY/CHAPTERS/006.md` («تاجرة كاليبرا»)** واجتاز فحص QA وتحديث `CONTINUITY_DATABASE.md`. الخطوة التالية: كتابة **`STORY/CHAPTERS/007.md` («ظلال الأزقة» — تجنيد أوريان)**.
