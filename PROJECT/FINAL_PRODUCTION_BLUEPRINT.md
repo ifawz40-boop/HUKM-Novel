@@ -1,14 +1,14 @@
 # الدليل النهائي لبيئة الإنتاج الروائي — FINAL PRODUCTION BLUEPRINT (`لعنة فيلمار`)
 
 **الحالة:** `PRODUCTION READY` | **التاريخ:** `2026-12-08`  
-**الهدف:** المرجع الموحّد الذي يمكّن أي كاتب أو نموذج ذكاء اصطناعي من فهم المشروع فورًا وبدء كتابة الفصل التالي (`STORY/CHAPTERS/006.md`) دون الحاجة لقراءة المستودع كاملًا.
+**الهدف:** المرجع الموحّد الذي يمكّن أي كاتب أو نموذج ذكاء اصطناعي من فهم المشروع فورًا وبدء كتابة الفصل التالي (`STORY/CHAPTERS/007.md` بعد [`006.md`](../STORY/CHAPTERS/006.md)) دون الحاجة لقراءة المستودع كاملًا.
 
 ---
 
 ## 1. خريطة المراجع السريعة (اقرأ هذه قبل كتابة أي فصل)
 1. **القرارات والمحظورات:** [CANON/DECISIONS.md](../CANON/DECISIONS.md) (`C-001`–`C-034`) + [CANON/CANON_RULES.md](../CANON/CANON_RULES.md).
-2. **أين توقفنا الآن (الحالة الحية):** [STORY/CONTINUITY/CONTINUITY_DATABASE.md](../STORY/CONTINUITY/CONTINUITY_DATABASE.md) (اليوم 5، مع بن 130 فضية، متبقي `4` أيام لاختبار أركس، الهدف التالي: لقاء **لين** في كاليبرا).
-3. **مخطط الفصل التالي والأركات:** [FIRST_20_CHAPTERS_DETAILED.md](../STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md) (ف1–20) + [CHAPTERS_021_TO_100_DETAILED.md](../STORY/ARC_OUTLINE/CHAPTERS_021_TO_100_DETAILED.md) (ف21–100) + [CHAPTERS_101_TO_500_DETAILED.md](../STORY/ARC_OUTLINE/CHAPTERS_101_TO_500_DETAILED.md) (ف101–500+) + [FACTIONS_AND_CHARACTERS_ARC_MATRIX.md](../STORY/ARC_OUTLINE/FACTIONS_AND_CHARACTERS_ARC_MATRIX.md) + [FATE_ALLIANCES_BETRAYALS_AND_LIFECYCLE.md](../STORY/ARC_OUTLINE/FATE_ALLIANCES_BETRAYALS_AND_LIFECYCLE.md) + [MYSTERIES_AND_SUBPLOTS_BIBLE.md](../STORY/SEEDS_AND_ECHOES/MYSTERIES_AND_SUBPLOTS_BIBLE.md).
+2. **أين توقفنا الآن (الحالة الحية):** [STORY/CONTINUITY/CONTINUITY_DATABASE.md](../STORY/CONTINUITY/CONTINUITY_DATABASE.md) (اليوم 5، مع بن 130 فضية، متبقي `4` أيام لاختبار أركس، الهدف التالي: لقاء **لين** وتفعيل بذرة `S-07` وتجنيد **أوريان**).
+3. **مخطط الفصل التالي والأركات وخطة التطوير الشاملة:** [COMPREHENSIVE_UPGRADE_MASTERPLAN.md](COMPREHENSIVE_UPGRADE_MASTERPLAN.md) (المراجعة الكاملة لـ `27` دفعة + خطط التطوير للركائز الـ `10`) + [FIRST_20_CHAPTERS_DETAILED.md](../STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md) (ف1–20) + [CHAPTERS_021_TO_100_DETAILED.md](../STORY/ARC_OUTLINE/CHAPTERS_021_TO_100_DETAILED.md) (ف21–100) + [CHAPTERS_101_TO_500_DETAILED.md](../STORY/ARC_OUTLINE/CHAPTERS_101_TO_500_DETAILED.md) (ف101–500+) + [FACTIONS_AND_CHARACTERS_ARC_MATRIX.md](../STORY/ARC_OUTLINE/FACTIONS_AND_CHARACTERS_ARC_MATRIX.md) + [FATE_ALLIANCES_BETRAYALS_AND_LIFECYCLE.md](../STORY/ARC_OUTLINE/FATE_ALLIANCES_BETRAYALS_AND_LIFECYCLE.md) + [MYSTERIES_AND_SUBPLOTS_BIBLE.md](../STORY/SEEDS_AND_ECHOES/MYSTERIES_AND_SUBPLOTS_BIBLE.md).
 4. **أسلوب الكتابة ومحرك التشويق:** [STORY/WRITING_BIBLE.md](../STORY/WRITING_BIBLE.md) + [HOOK_AND_PAYOFF_ENGINE.md](../STORY/HOOK_AND_PAYOFF_ENGINE.md) + [VOICE_AND_SCENE_SAMPLES.md](../WRITING/VOICE_AND_SCENE_SAMPLES.md).
 5. **الموسوعة المرجعية الكاملة (16 ركنًا — [MASTER_ESTABLISHMENT_PLAN.md](MASTER_ESTABLISHMENT_PLAN.md)):**
    - **العالم والأجناس (`WORLD/`):** `NON_HUMAN_SPECIES_BIBLE.md` (`6` أجناس داخل النطاق + `3` أجناس خارجية للمُفكِّكات)، `THE_GREAT_VEIL_MATRIX.md`, `ANCHOR_STATIONS_AND_DISMANTLERS.md`, `01–03_BELT.md`, `GALACTIC_GEOGRAPHY_MAP.md`, `GALACTIC_SECTORS_DETAILED.md`, `SIRIS_ENCYCLOPEDIA.md`, `SIRIS_DISTRICTS_AND_STREETS.md`, `PLANETARY_ATLAS_YOUNG_BELT.md`, `PLANETARY_ATLAS_MIDDLE_AND_ANCIENT.md`, `COSMIC_TIMELINE.md`, `GREAT_HISTORICAL_EVENTS.md`, `PHILOSOPHIES_LAWS_AND_LANGUAGES.md`, `DAILY_LIFE_FOOD_AND_CUSTOMS.md`, `BESTIARY_AND_XENO_THREATS.md`, `RESOURCES_DATABASE.md`.
@@ -27,27 +27,29 @@
 
 ---
 
-## 3. نظام ضمان الجودة الدائم (16-Step QA Pipeline)
-لا يُعتمد أي فصل جديد قبل اجتياز الخطوات الـ 16 التالية:
+## 3. نظام ضمان الجودة الدائم (18-Step QA Pipeline)
+لا يُعتمد أي فصل جديد قبل اجتياز الخطوات الـ 18 التالية:
 1. مراجعة مخطط الفصل في `FIRST_20_CHAPTERS_DETAILED.md` أو `FIRST_100_CHAPTERS_ROADMAP.md`.
 2. مراجعة قواعد `CANON/DECISIONS.md` والمحظورات في `CANON/CANON_RULES.md`.
-3. كتابة المسودة وفق `STORY/WRITING_BIBLE.md`.
-4. مراجعة المنطق والسببية (لا مصادفات منقذة، لكل نجاح ثمن).
-5. مراجعة أصوات الشخصيات واستقلاليتها (عدم تشابه الحوار).
-6. مراجعة الحوار (إزالة الشرح المصطنع للمعلومات المعروفة).
-7. مراجعة الإيقاع وتنوع المشاهد.
-8. مراجعة الوصف الحسي وتجنب المحاضرات الموسوعية.
-9. مراجعة الاستمرارية (الأعمار، الميزانية، الإصابات، المسافات، الرتب).
-10. مراجعة المعلومات الجديدة التي اكتسبتها كل شخصية.
-11. تحديث `Character Tracking` في `STORY/CONTINUITY/CONTINUITY_DATABASE.md`.
-12. تحديث `Timeline Tracking` في `CONTINUITY_DATABASE.md`.
-13. تحديث `Power Tracking` (إن حدث تطور أو اختراع جديد في `SCIENCE_AND_INVENTIONS.md`).
-14. تحديث `STORY/SEEDS_AND_ECHOES/SEEDS_REGISTRY.md`.
-15. إضافة سطر الفصل إلى `Chapter Ledger` في `CONTINUITY_DATABASE.md`.
-16. مراجعة نهائية وCommit على Git.
+3. **التدقيق الحسابي والزمني المسبق:** مطابقة الأرصدة النقدية، الأيام المتبقية، الأعداد العسكرية، والتكلفة الاقتصادية (`WRITING_BIBLE.md` القسم 6).
+4. كتابة المسودة وفق `STORY/WRITING_BIBLE.md`.
+5. مراجعة المنطق والسببية (لا مصادفات منقذة، لكل نجاح ثمن، لا ضربة قاضية مجانية).
+6. مراجعة أصوات الشخصيات واستقلاليتها (عدم تشابه الحوار).
+7. مراجعة الحوار (إزالة الشرح المصطنع للمعلومات المعروفة).
+8. مراجعة الإيقاع وتنوع المشاهد (منع الغياب الطويل للبطل أو الحلفاء).
+9. مراجعة الوصف الحسي وتجنب المحاضرات الموسوعية.
+10. **مراجعة الأثر البيئي والاجتماعي:** التحقق من ضغط الإمداد، الاستنزاف الطاقي، و«التآكل الصامت داخل النصر» عند القمم (`COMPREHENSIVE_UPGRADE_MASTERPLAN.md`).
+11. مراجعة الاستمرارية (الأعمار، الميزانية، الإصابات، المسافات، الرتب).
+12. مراجعة المعلومات الجديدة التي اكتسبتها كل شخصية.
+13. تحديث `Character Tracking` في `STORY/CONTINUITY/CONTINUITY_DATABASE.md`.
+14. تحديث `Timeline Tracking` في `CONTINUITY_DATABASE.md`.
+15. تحديث `Power Tracking` (إن حدث تطور أو اختراع جديد في `SCIENCE_AND_INVENTIONS.md`).
+16. تحديث `STORY/SEEDS_AND_ECHOES/SEEDS_REGISTRY.md`.
+17. إضافة سطر الفصل إلى `Chapter Ledger` في `CONTINUITY_DATABASE.md`.
+18. مراجعة نهائية وCommit على Git.
 
 ---
 
 ## 4. نقطة البداية الفورية للكتابة
-- **الملف التالي المطلوب إنشاؤه:** `STORY/CHAPTERS/006.md` — **«الفصل السادس: تاجرة كاليبرا»**.
-- **المدخل الدقيق:** مساء اليوم الخامس؛ يتسلل بن وكيران من حي المنبوذين نحو سوق كاليبرا لمقابلة التاجرة **لين** ومحاسبتها **ميراي** وعقد صفقة ندية تمنحهما كفالة تجارية لاختبارات أكاديمية أركس (المتبقي لها 4 أيام).
+- **آخر فصل مكتوب:** [`STORY/CHAPTERS/006.md`](../STORY/CHAPTERS/006.md) — **الملف التالي المطلوب إنشاؤه:** `STORY/CHAPTERS/007.md`.
+- **المدخل الدقيق:** استكمال مسار بن وكيران نحو شراكة السوق مع **لين** ومراقبة حركة **أوريان** وعصابة سيلفر مع بقاء `4` أيام على اختبار أكاديمية أركس (سيرس ما زالت معزولة ديموغرافيًا بشريًا وفق `C-034`).
