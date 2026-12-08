@@ -1,43 +1,50 @@
 # ابدأ من هنا — بوابة تسليم كتابة «لعنة فيلمار» لأي نموذج ذكاء اصطناعي (`START HERE`)
 
-**الحالة:** `CANON / MODEL-AGNOSTIC ONBOARDING` | **آخر تحديث:** `2026-12-08`  
-**الهدف:** تمكين **أي نموذج ذكاء اصطناعي أو كاتب بشري** من استلام مشروع رواية **«لعنة فيلمار» (`HUKM-Novel`)** وكتابة الفصل التالي بدقة أدبية واستمرارية `100%` **دون أي اعتماد على ذاكرة محادثات سابقة**.
+**الحالة:** `CANON / MODEL-AGNOSTIC ONBOARDING (Tier 5)` | **آخر تحديث:** `2026-12-08`
+**الهدف:** تمكين **أي نموذج ذكاء اصطناعي أو كاتب بشري** من استلام مشروع رواية **«لعنة فيلمار» (`HUKM-Novel`)** وكتابة **أي فصل مستهدف (`008–Final`)** باستمرارية وجودة كاملتين **دون أي اعتماد على ذاكرة محادثات سابقة**.
 
 ---
 
-## 1. ترتيب القراءة الإلزامي قبل كتابة أي فصل (لا تختصر هذه الخطوات!)
+## 1. القاعدة الحاكمة قبل فتح أي ملف (`Authority & Anti-Conflict Rule`)
 
-اقرأ الملفات التالية بالترتيب الدقيق:
-1. **الهوية والمعمار العام:** [`../MASTER_STORY_ARCHITECTURE.md`](../MASTER_STORY_ARCHITECTURE.md) *(القواعد العليا وهرمية المصدر الوحيد للحقيقة)*.
-2. **القرارات الكانونية والأسماء المعتمدة:** [`../../CANON/DECISIONS.md`](../../CANON/DECISIONS.md) (`C-001`–`C-034`) + [`../../PROJECT/MASTER_NAMING_REGISTRY.md`](../../PROJECT/MASTER_NAMING_REGISTRY.md) *(ممنوع استخدام أي اسم مُستبدَل أو مصطلح من روايات أخرى!)*.
-3. **الذاكرة الحية للاستمرارية والمال والزمن:**
-   - [`../CONTINUITY/CONTINUITY_DATABASE.md`](../CONTINUITY/CONTINUITY_DATABASE.md) *(الرصيد الدقيق بالفضية، اليوم الحالي، العقود، جروح الشخصيات)*.
-   - [`../CONTINUITY/CHARACTER_KNOWLEDGE_MATRIX.md`](../CONTINUITY/CHARACTER_KNOWLEDGE_MATRIX.md) *(من يعرف ماذا ومتى — لمنع تسرب الأسرار)*.
-4. **آخر فصلين مكتوبين فعليًا:** مثلًا قبل كتابة `008.md`، اقرأ [`../CHAPTERS/006.md`](../CHAPTERS/006.md) و[`../CHAPTERS/007.md`](../CHAPTERS/007.md) كاملَين لضبط النبرة والإيقاع والتفاصيل الحسية.
-5. **بطاقة مخطط الفصل المطلوب داخل ملف الأرك الخاص به:**
-   - للأرك `1` (`008–020`): [`../ARC_OUTLINE/ARC_01_RUST_AND_SHADOW_MARKET.md`](../ARC_OUTLINE/ARC_01_RUST_AND_SHADOW_MARKET.md).
-   - للأركات `2–6`: ملفات `ARC_02` حتى `ARC_06` في [`../ARC_OUTLINE/`](../ARC_OUTLINE/ARC_02_CITADEL_AND_CALIBRA.md).
-6. **دليل الأسلوب وقائمة المحظورات:** [`../WRITING_BIBLE.md`](../WRITING_BIBLE.md) + [`../../WRITING/STYLE_GUIDE.md`](../../WRITING/STYLE_GUIDE.md).
-7. **سجل البذور والأصداء والأسعار:** [`../SEEDS_AND_ECHOES/SEEDS_REGISTRY.md`](../SEEDS_AND_ECHOES/SEEDS_REGISTRY.md) + [`../../TECHNOLOGY/ECONOMY_SYSTEM.md`](../../TECHNOLOGY/ECONOMY_SYSTEM.md).
+> **عند وجود أي تعارض بين ملفين، اتبع هرمية السلطة في [`PROJECT/FILE_AUTHORITY_HIERARCHY.md`](../../PROJECT/FILE_AUTHORITY_HIERARCHY.md). لا تدمج نسختين متعارضتين من Canon. لا تستخدم ملفًا تاريخيًا (`HISTORICAL REFERENCE — SUPERSEDED`) لتجاوز ملف معتمد أحدث.**
 
 ---
 
-## 2. منظومة ملفات التسليم داخل هذا المجلد (`STORY/AI_WRITING_HANDOFF/`)
+## 2. خطوات الدخول السياقي لكتابة أي فصل `[XXX]` (لا تقرأ المستودع كله!)
 
-| الملف | الوظيفة | متى تستخدمه؟ |
+1. **حدد رقم الفصل المستهدف `[XXX]` وحالة بطاقته:** افتح [`CHAPTER_DOSSIER_PROGRESS.md`](CHAPTER_DOSSIER_PROGRESS.md) لمعرفة الأرك الذي يتبعه الفصل وهل بطاقته الفردية (`STORY/CHAPTER_DOSSIERS/XXX_DOSSIER.md`) مكتملة أم ناقصة.
+2. **تحقق من شرط البطاقة الفردية (إلزامي):**
+   - إذا وُجدت بطاقة فردية بحالة `REVIEWED` أو `APPROVED`، اقرأها كاملةً كمرجعك التنفيذي المباشر.
+   - **إذا لم توجد بطاقة فردية للفصل (أو كان الفصل مغطىً بكتلة مجمعة فقط):** يُحظر كتابة الفصل مباشرةً! أنشئ أولًا بطاقة فردية وفق [`CHAPTER_DOSSIER_TEMPLATE.md`](CHAPTER_DOSSIER_TEMPLATE.md) من المراجع المعتمدة، وأجرِ مراجعة استمرارية، وإذا تضمنت قرار Canon غير محسوم فأوقف الكتابة وانتظر اعتماد المستخدم.
+3. **اقرأ المراجع الأساسية الحاكمة (ترتيب إلزامي):**
+   - [`PROJECT/FILE_AUTHORITY_HIERARCHY.md`](../../PROJECT/FILE_AUTHORITY_HIERARCHY.md)
+   - [`CANON/DECISIONS.md`](../../CANON/DECISIONS.md) + [`PROJECT/MASTER_NAMING_REGISTRY.md`](../../PROJECT/MASTER_NAMING_REGISTRY.md)
+   - [`STORY/MASTER_STORY_ARCHITECTURE.md`](../MASTER_STORY_ARCHITECTURE.md)
+   - ملف الأرك المعني فقط في `STORY/ARC_OUTLINE/ARC_0X_*.md`
+   - بطاقة الفصل الفردية `STORY/CHAPTER_DOSSIERS/XXX_DOSSIER.md`
+   - الفصل السابق المكتوب فعليًا (`STORY/CHAPTERS/[XXX-1].md`)
+   - [`STORY/CONTINUITY/CONTINUITY_DATABASE.md`](../CONTINUITY/CONTINUITY_DATABASE.md) + [`STORY/CONTINUITY/CHARACTER_KNOWLEDGE_MATRIX.md`](../CONTINUITY/CHARACTER_KNOWLEDGE_MATRIX.md)
+   - [`STORY/WRITING_BIBLE.md`](../WRITING_BIBLE.md) + [`CHAPTER_QA_CHECKLIST.md`](CHAPTER_QA_CHECKLIST.md)
+4. **اقرأ المراجع السياقية حسب حاجة الفصل فقط:**
+   - ملفات الشخصيات المشاركة فقط (`CHARACTERS/`) + [`RELATIONSHIP_NETWORK.md`](../../CHARACTERS/RELATIONSHIP_NETWORK.md)
+   - [`SEEDS_REGISTRY.md`](../SEEDS_AND_ECHOES/SEEDS_REGISTRY.md) + [`MYSTERIES_AND_SUBPLOTS_BIBLE.md`](../SEEDS_AND_ECHOES/MYSTERIES_AND_SUBPLOTS_BIBLE.md) (عند ارتباط سر أو خط فرعي)
+   - [`ECONOMY_SYSTEM.md`](../../TECHNOLOGY/ECONOMY_SYSTEM.md) (عند وجود معاملات مالية أو إمداد)
+   - ملفات العالم/القوة/الأجناس المتخصصة عند ارتباط الفصل بها (مثل [`NON_HUMAN_SPECIES_BIBLE.md`](../../WORLD/CIVILIZATIONS/NON_HUMAN_SPECIES_BIBLE.md) بدءًا من الأرك `3`).
+5. **ماذا تفعل إذا وجدت تعارضًا أو نقصًا؟**
+   - طبّق هرمية [`FILE_AUTHORITY_HIERARCHY.md`](../../PROJECT/FILE_AUTHORITY_HIERARCHY.md) لإصلاح المرجع الأدنى فقط.
+   - إذا كان النقص/التعارض يمس Canon أو قرارًا إبداعيًا غير معتمد، سجّله كـ `UNRESOLVED` في قسم `15` من البطاقة وتوقف قبل الافتراض.
+
+---
+
+## 3. خريطة ملفات حزمة التسليم (`STORY/AI_WRITING_HANDOFF/`)
+
+| الملف | الوظيفة | متى يُستخدم؟ |
 |---|---|---|
-| [`START_HERE.md`](START_HERE.md) | خريطة الدخول السريع وترتيب القراءة | أول ملف تقرؤه عند بدء أي جلسة جديدة |
-| [`MASTER_WRITING_PROMPT.md`](MASTER_WRITING_PROMPT.md) | البرومبت التنفيذي الجاهز للنسخ لأي نموذج | عند تكليف أي نموذج بكتابة فصل جديد |
-| [`CHAPTER_CONTEXT_TEMPLATE.md`](CHAPTER_CONTEXT_TEMPLATE.md) | قالب حزمة السياق الدقيق للفصل الواحد | لتجهيز «بطاقة حقائق» قبل صياغة المسودة |
-| [`CHAPTER_QA_CHECKLIST.md`](CHAPTER_QA_CHECKLIST.md) | قائمة فحص الجودة والاستمرارية (`20` بندًا) | إلزامي بعد كتابة المسودة وقبل اعتماد الفصل |
-| [`MODEL_HANDOFF_PROTOCOL.md`](MODEL_HANDOFF_PROTOCOL.md) | بروتوكول إغلاق الجلسة وتحديث السجلات | إلزامي بعد اعتماد كل فصل لتسليم الراية للجلسة التالية |
-
----
-
-## 3. الحالة الحية الحالية للمشروع (`Snapshot`)
-- **آخر فصل مكتوب ومنقّح بالكامل:** [`STORY/CHAPTERS/007.md`](../CHAPTERS/007.md).
-- **الفصل التالي الجاهز للكتابة:** **الفصل `008` — «صندوق الجد جوليان»** (بطاقته الكاملة في [`ARC_01_RUST_AND_SHADOW_MARKET.md`](../ARC_OUTLINE/ARC_01_RUST_AND_SHADOW_MARKET.md)).
-- **الأرقام الحرجة عند نهاية `007.md`:**
-  - الرصيد النقدي: **`36` فضية مع بن + `40` فضية مع سارا = `76` فضية** إجماليًا (`+5` مؤجلة لأوريان بعد `3` أيام).
-  - التوقيت: **قبيل فجر اليوم `6`** (المتبقي لاختبار أركس: **`4` أيام**؛ موعد تسليم `15` ختمًا مصلحًا للين: **صباح اليوم `6`**).
-  - جرح كيران: في **جانبه الأيمن** (شبه ملتئم).
+| [`START_HERE.md`](START_HERE.md) | خريطة الدخول السياقي لأي فصل | عند بدء أي جلسة جديدة |
+| [`MASTER_WRITING_PROMPT.md`](MASTER_WRITING_PROMPT.md) | البرومبت التنفيذي الصالح لأي فصل | لتكليف أي نموذج بكتابة فصل محدد |
+| [`CHAPTER_DOSSIER_TEMPLATE.md`](CHAPTER_DOSSIER_TEMPLATE.md) | القالب الموحد (`15` قسمًا) للبطاقة الفردية | لإنشاء أو تدقيق بطاقة أي فصل قبل كتابته |
+| [`CHAPTER_DOSSIER_PROGRESS.md`](CHAPTER_DOSSIER_PROGRESS.md) | سجل التقدم وحالة كل فصل (`001–Final`) | لمعرفة الجاهز والناقص والمعلّق |
+| [`CHAPTER_CONTEXT_TEMPLATE.md`](CHAPTER_CONTEXT_TEMPLATE.md) | قالب حزمة السياق القابل لأي فصل | لتجهيز بطاقة حقائق الجلسة قبل المسودة |
+| [`CHAPTER_QA_CHECKLIST.md`](CHAPTER_QA_CHECKLIST.md) | معايير الجودة (`Quality Before Quantity`) | إلزامي بعد المسودة وقبل اعتماد الفصل |
+| [`MODEL_HANDOFF_PROTOCOL.md`](MODEL_HANDOFF_PROTOCOL.md) | بروتوكول التسليم والإغلاق بلا ذاكرة سابقة | إلزامي عند تسليم الراية بعد كل فصل |

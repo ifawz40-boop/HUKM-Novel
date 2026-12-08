@@ -1,6 +1,7 @@
-# الخريطة التفصيلية للأركات المتقدمة (الأرك 4 – الأرك 6) — Pillar 14b
+# [مرجع تاريخي مُستبدَل] الخريطة القديمة للأركات المتقدمة (الأرك 4 – الأرك 6)
 
-**الحالة:** `FOUNDATIONAL` (امتداد مباشر لـ [FIRST_100_CHAPTERS_ROADMAP.md](FIRST_100_CHAPTERS_ROADMAP.md) و[FACTIONS_AND_CHARACTERS_ARC_MATRIX.md](FACTIONS_AND_CHARACTERS_ARC_MATRIX.md))
+**الحالة:** `HISTORICAL REFERENCE — SUPERSEDED`
+> **تنبيه إلزامي:** هذا الملف محفوظ لأغراض التوثيق التاريخي، ولا يُستخدم لتحديد أحداث الفصول أو حدود الأركات الحالية (تم توحيد حدود الأرك 5 عند `351–460` والأرك 6 عند `461–Final`)، وليس مصدر Canon مستقلًا. ارجع إلى [`ARC_04_MIDDLE_BELT_GATES.md`](ARC_04_MIDDLE_BELT_GATES.md)، [`ARC_05_ANCIENT_CAPITALS_AND_STATIONS.md`](ARC_05_ANCIENT_CAPITALS_AND_STATIONS.md)، [`ARC_06_VEIL_REENGINEERING_AND_DETERRENCE.md`](ARC_06_VEIL_REENGINEERING_AND_DETERRENCE.md)، وهرمية السلطة في [`PROJECT/FILE_AUTHORITY_HIERARCHY.md`](../../PROJECT/FILE_AUTHORITY_HIERARCHY.md).
 
 ---
 

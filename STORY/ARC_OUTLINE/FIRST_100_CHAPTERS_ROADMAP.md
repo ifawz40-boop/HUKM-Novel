@@ -1,6 +1,7 @@
-# خطة أول 100 فصل، وهندسة الأسرار، واتجاه النهاية الكبرى
+# [مرجع تاريخي مُستبدَل] الخارطة المبكرة لأول 100 فصل
 
-**الحالة:** `FOUNDATIONAL` | **الهدف:** خارطة سردية تمنع الارتجال عبر أول 100 فصل وترسم الأفق البعيد للرواية.
+**الحالة:** `HISTORICAL REFERENCE — SUPERSEDED`
+> **تنبيه إلزامي:** هذا الملف محفوظ لأغراض التوثيق التاريخي، ولا يُستخدم لتحديد أحداث الفصول أو حدود الأركات الحالية، وليس مصدر Canon مستقلًا. ارجع إلى ملفات الأركات المعتمدة ([`ARC_01_RUST_AND_SHADOW_MARKET.md`](ARC_01_RUST_AND_SHADOW_MARKET.md)، [`ARC_02_CITADEL_AND_CALIBRA.md`](ARC_02_CITADEL_AND_CALIBRA.md)، [`ARC_03_IRON_SECTOR_UNIFICATION.md`](ARC_03_IRON_SECTOR_UNIFICATION.md))، وهرمية السلطة في [`PROJECT/FILE_AUTHORITY_HIERARCHY.md`](../../PROJECT/FILE_AUTHORITY_HIERARCHY.md).
 
 ---
 

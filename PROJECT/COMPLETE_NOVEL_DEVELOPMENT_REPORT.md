@@ -1,7 +1,7 @@
 # تقرير التطوير الروائي والمعمار الشامل — Complete Novel Development & QA Report (`HUKM`)
 
-**الحالة:** `FINAL DELIVERY REPORT` | **التاريخ:** `2026-12-08`  
-**المستودع:** `/home/antigravity/ifawz40-boop/HUKM-Novel` (`main` — التغييرات محفوظة محليًا دون `git commit` أو `git push` التزامًا بتوجيه المهمة).
+**الحالة:** `HISTORICAL SNAPSHOT — SYNCED ON GITHUB main` | **تاريخ التقرير الأصلي:** `2026-12-08` | **آخر تحديث للحالة التشغيلية:** `2026-12-08`
+**الحالة التشغيلية المحدّثة:** جميع الملفات المذكورة في هذا التقرير قد رُفعت وأصبحت موجودة على الفرع الرئيسي `main` في GitHub (الالتزام المحلي المسجّل في Git: `8d6afe9`). للتدقيق النهائي وتوحيد هرمية السلطة ونظام البطاقات الفردية، راجع التقرير اللاحق [`PROJECT/FINAL_CONSOLIDATION_REPORT.md`](FINAL_CONSOLIDATION_REPORT.md).
 
 ---
 

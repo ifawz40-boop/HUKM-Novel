@@ -1,7 +1,7 @@
-# المخطط التفصيلي للفصول 101 إلى 500+ (نصف الأرك الثالث الثاني والأركات 4–6)
+# [مرجع تاريخي مُستبدَل] المخطط التفصيلي القديم للفصول 101 إلى 500+
 
-**الحالة:** `CANON / FOUNDATIONAL`  
-يسد هذا المخطط الفجوة بين `ف100` و`ف151` بسلاسة تامة، ويبني العمود الفقري المفصّل للفصول `101–500+` عبر الكتل العشرية والأركات المتقدمة.
+**الحالة:** `HISTORICAL REFERENCE — SUPERSEDED`
+> **تنبيه إلزامي:** هذا الملف محفوظ لأغراض التوثيق التاريخي، ولا يُستخدم لتحديد أحداث الفصول أو حدود الأركات الحالية، وليس مصدر Canon مستقلًا. ارجع إلى ملفات الأركات المعتمدة ([`ARC_03_IRON_SECTOR_UNIFICATION.md`](ARC_03_IRON_SECTOR_UNIFICATION.md)، [`ARC_04_MIDDLE_BELT_GATES.md`](ARC_04_MIDDLE_BELT_GATES.md)، [`ARC_05_ANCIENT_CAPITALS_AND_STATIONS.md`](ARC_05_ANCIENT_CAPITALS_AND_STATIONS.md)، [`ARC_06_VEIL_REENGINEERING_AND_DETERRENCE.md`](ARC_06_VEIL_REENGINEERING_AND_DETERRENCE.md))، والبطاقة الفردية للفصل في `STORY/CHAPTER_DOSSIERS/`، وهرمية السلطة في [`PROJECT/FILE_AUTHORITY_HIERARCHY.md`](../../PROJECT/FILE_AUTHORITY_HIERARCHY.md).
 
 ---
 
