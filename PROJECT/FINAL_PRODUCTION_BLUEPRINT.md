@@ -8,7 +8,7 @@
 ## 1. خريطة المراجع السريعة (اقرأ هذه قبل كتابة أي فصل)
 1. **القرارات والمحظورات:** [CANON/DECISIONS.md](../CANON/DECISIONS.md) (`C-001`–`C-033`) + [CANON/CANON_RULES.md](../CANON/CANON_RULES.md).
 2. **أين توقفنا الآن (الحالة الحية):** [STORY/CONTINUITY/CONTINUITY_DATABASE.md](../STORY/CONTINUITY/CONTINUITY_DATABASE.md) (اليوم 5، مع بن 130 فضية، متبقي `4` أيام لاختبار أركس، الهدف التالي: لقاء **لين** في كاليبرا).
-3. **مخطط الفصل التالي:** [STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md](../STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md) (الفصل 6: *تاجرة كاليبرا*) + [FIRST_100_CHAPTERS_ROADMAP.md](../STORY/ARC_OUTLINE/FIRST_100_CHAPTERS_ROADMAP.md).
+3. **مخطط الفصل التالي والأركات:** [STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md](../STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md) (الفصل 6: *تاجرة كاليبرا*) + [FIRST_100_CHAPTERS_ROADMAP.md](../STORY/ARC_OUTLINE/FIRST_100_CHAPTERS_ROADMAP.md) + [FACTIONS_AND_CHARACTERS_ARC_MATRIX.md](../STORY/ARC_OUTLINE/FACTIONS_AND_CHARACTERS_ARC_MATRIX.md).
 4. **أسلوب الكتابة الموحّد:** [STORY/WRITING_BIBLE.md](../STORY/WRITING_BIBLE.md).
 5. **الموسوعة المرجعية عند الحاجة:**
    - العالم: `WORLD/` (`THE_GREAT_VEIL_MATRIX.md`, `01_YOUNG_BELT.md`, `02_MIDDLE_BELT.md`, `03_ANCIENT_BELT.md`, `GALACTIC_GEOGRAPHY_MAP.md`, `SIRIS_ENCYCLOPEDIA.md`, `COSMIC_TIMELINE.md`, `RESOURCES_DATABASE.md`).
