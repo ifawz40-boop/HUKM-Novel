@@ -18,9 +18,9 @@
 - **الدليل الرئيسي:** [00_RESEARCH_MASTER_INDEX.md](../REFERENCE_ANALYSIS/LORD_OF_TRUTH/00_RESEARCH_MASTER_INDEX.md)
 - **سجل التقدم النهائي:** [RESEARCH_PROGRESS.md](../REFERENCE_ANALYSIS/LORD_OF_TRUTH/RESEARCH_PROGRESS.md) (`27 / 27` دفعة مكتملة حتى ف`2605` + [15_FINAL_RESEARCH_SYNTHESIS.md](../REFERENCE_ANALYSIS/LORD_OF_TRUTH/15_FINAL_RESEARCH_SYNTHESIS.md)).
 - **اعتماد القرارات في Canon:** تم اعتماد `C-015` – `C-032` وإصلاح `C-009` و`C-012` و`C-013` في [CANON/DECISIONS.md](../CANON/DECISIONS.md).
-- **الجاهزية الإنتاجية الشاملة (`PRODUCTION READY` — Phases 0–14 مكتملة):** حُسمت `C-030` و`C-033`، أُصلحت جميع التناقضات (`FINAL_ARCHITECTURE_AUDIT.md`)، واجتاز المشروع 6 اختبارات محاكاة (`SIMULATION_AND_STRESS_TESTS.md`). المرجع الموحّد للإنتاج: [FINAL_PRODUCTION_BLUEPRINT.md](FINAL_PRODUCTION_BLUEPRINT.md).
+- **الموسوعة التأسيسية الشاملة (`16` ركنًا — مكتملة بالكامل ومُحقَّق من ترابطها):** أُنجزت ملفات العالم والقطاعات والأطلس الكوكبي والحوليات التاريخية، ونظام القوة والـ 25 تقنية وميكانيكا بروتوكول فيلمار، و`150+` سجل شخصية (`A/B/C/D` ومؤسسات)، و`47` مؤسسة ونظم الحكم والوزارات، ومخطط `ف1–100` والأركات `4–6` والخطوط السردية المستقلة الـ 7 ([FINAL_UNIVERSE_VERIFICATION.md](FINAL_UNIVERSE_VERIFICATION.md) و[FINAL_PRODUCTION_BLUEPRINT.md](FINAL_PRODUCTION_BLUEPRINT.md)).
 
 ---
 
 ## 3. نقطة الاستكمال الدقيقة
-- **البدء الفوري بكتابة `STORY/CHAPTERS/006.md` («تاجرة كاليبرا»)** باتباع [FINAL_PRODUCTION_BLUEPRINT.md](FINAL_PRODUCTION_BLUEPRINT.md) و[FIRST_20_CHAPTERS_DETAILED.md](../STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md) و[WRITING_BIBLE.md](../STORY/WRITING_BIBLE.md)، وتحديث [CONTINUITY_DATABASE.md](../STORY/CONTINUITY/CONTINUITY_DATABASE.md) بعد كل فصل.
+- الموسوعة التأسيسية الشاملة مكتملة ومقفلة على الـ Canon؛ الخطوة التالية عند رغبة المؤلف هي استئناف الإنتاج الروائي بدءًا من **`STORY/CHAPTERS/007.md` («ظلال الأزقة»)** وفق [FIRST_20_CHAPTERS_DETAILED.md](../STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md) و[WRITING_BIBLE.md](../STORY/WRITING_BIBLE.md).
