@@ -20,3 +20,12 @@
 
 ## المستوى D — الشخصيات المحلية والعابرة (12)
 - جالين «الأعرج»، رينا، تاريك، سلمى، مروان، ليلى، رئيس العمال هارلان، السيدة فيرا، الحارس رامي، جود، سامي، داوود.
+
+---
+
+## الامتداد المؤسسي عبر الأحزمة الثلاثة (+82 شخصية جديدة مرتبطة بـ 30 مؤسسة)
+تم توزيع الشخصيات المؤسسية الجديدة (قادة مستوى B، كوادر مستوى C، وعاملون/خلفيات مستوى D) داخل ملفات مؤسساتها لضمان السياق التنظيمي الكامل:
+- **مؤسسات الحزام اليافع (10 مؤسسات — 30 شخصية):** [01_YOUNG_BELT_INSTITUTIONS.md](../FACTIONS/REGIONAL_DOSSIERS/01_YOUNG_BELT_INSTITUTIONS.md)
+- **مؤسسات الحزام المتوسط (12 مؤسسة — 36 شخصية):** [02_MIDDLE_BELT_INSTITUTIONS.md](../FACTIONS/REGIONAL_DOSSIERS/02_MIDDLE_BELT_INSTITUTIONS.md)
+- **مؤسسات الحزام العتيق (8 مؤسسات — 24 شخصية):** [03_ANCIENT_BELT_INSTITUTIONS.md](../FACTIONS/REGIONAL_DOSSIERS/03_ANCIENT_BELT_INSTITUTIONS.md)
+- **مصفوفة الروابط بين الـ 47 مؤسسة:** [FACTION_RELATIONSHIP_MATRIX.md](../FACTIONS/FACTION_RELATIONSHIP_MATRIX.md)
