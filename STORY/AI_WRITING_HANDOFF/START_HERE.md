@@ -37,6 +37,10 @@
    - افتح ملف الأرك الحالي من `STORY/ARC_OUTLINE/` (ابدأ بـ `ARC_01_RUST_AND_SHADOW_MARKET.md`).
    - راجع `STORY/CONTINUITY/CONTINUITY_DATABASE.md` و`STORY/SEEDS_AND_ECHOES/SEEDS_REGISTRY.md`.
    - اقرأ آخر فصلين مكتوبين في `STORY/CHAPTERS/` (إن وُجدا) لضمان سلاسة الاتصال.
+
+5. **مرجعية تحليل *Lord of Truth* (لإتقان الإيقاع والتدرج وبناء الإمبراطورية):**
+   - اقرأ `REFERENCE_ANALYSIS/LORD_OF_TRUTH/14_APPLICATION_TO_FILMAR_NOVEL.md` و`15_FINAL_RESEARCH_SYNTHESIS.md`.
+   - وعند كتابة أرك معين، راجع الدفعة المقابلة في `REFERENCE_ANALYSIS/LORD_OF_TRUTH/BATCHES/` (مثل `BATCH_001_CHAPTERS_001-100.md` لبدايات البقاء والصعود) للاستفادة من **هندسة الإيقاع والسببية وبناء العالم والتحول الكوكبي** — مع الالتزام التام بالأصالة `100%` وعدم نسخ أي اسم أو حدث أو حبكة.
    - *(ملاحظة: اقرأ ملفات `WORLD/` و`CHARACTERS/` و`FACTIONS/` عند الحاجة للمشهد فقط، ولا تُغرق سياقك بها كلها دفعة واحدة).*
 
 ---
