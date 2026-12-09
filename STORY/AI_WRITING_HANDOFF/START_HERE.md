@@ -1,9 +1,6 @@
 # نقطة الانطلاق لأي نموذج ذكاء اصطناعي — AI Writer Onboarding & Master Prompt
 
-> [!WARNING]
-> **تنبيه تعارض مع المرحلة الأولى (`STAGE 1 CANON AUDIT`):** يحتوي هذا الملف على تصورات أقدم تتعارض مع قرارات المؤلف المعتمدة (`C-035`–`C-041` — **التعارضات #1 و#2 و#5 (يُحظر بدء كتابة الفصول وفق المسارات السبعة أو قيد فيلمار القديم قبل حسم المرحلة الثانية)**). المحتوى محفوظ تاريخيًا دون حذف ولا يُعمل بالأجزاء المتعارضة منه قبل المواءمة؛ راجع [`DECISIONS.md`](../../CANON/DECISIONS.md) و[`POWER_SYSTEM_STAGE1_CONFLICTS.md`](../../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md).
-
-**الحالة:** `CANON / ACTIVE HANDOFF` | **آخر تحديث:** `2026-12-09`
+**الحالة:** `CANON / ACTIVE HANDOFF (STAGE 1 & 2 ALIGNED)` | **آخر تحديث:** `2026-12-09`
 **الهدف:** تمكين أي نموذج ذكاء اصطناعي جديد من فهم مستودع رواية **«لعنة فيلمار» (`HUKM-Novel`)** خلال دقائق دون الحاجة لأي محادثات سابقة، والبدء فورًا بكتابة الفصول بأسلوب روائي بشري متماسك.
 
 ---
@@ -21,20 +18,23 @@
 لا تقرأ المستودع عشوائيًا؛ التزم بهرمية السلطة التالية لتفهم العالم والنظام والشخصيات خلال دقائق:
 
 1. **نقطة البداية والـ Canon (المصدر الأعلى للحقيقة):**
-   - `PROJECT/CONTINUE_HERE.md` (لمعرفة أين وصلنا وما الفصل المطلوب الآن).
-   - `CANON/DECISIONS.md` (القرارات غير القابلة للكسر `C-001`–`C-034`).
-   - `PROJECT/MASTER_NAMING_REGISTRY.md` (الأسماء المعتمدة والمصطلحات المحظورة).
+   - `PROJECT/CONTINUE_HERE.md` (لمعرفة أين وصلنا وما المطلوب الآن).
+   - `CANON/DECISIONS.md` (القرارات المعتمدة `C-001`–`C-045` مع أولوية `C-035`–`C-045`).
+   - `PROJECT/MASTER_NAMING_REGISTRY.md` (الأسماء والمصطلحات المعتمدة في القسم `5` والمصطلحات المعلقة).
 
 2. **المعمار القصصي ومحرك الصنعة البشري:**
-   - `STORY/MASTER_STORY_ARCHITECTURE.md` (هوية الرواية، الأركات الستة المسرّعة، والتحول من سيرس إلى ملحمة صقل متعددة الكواكب).
+   - `STORY/MASTER_STORY_ARCHITECTURE.md` (هوية الرواية، الأركات الستة المواءمة، والانتقال من سيرس إلى الكون).
    - `STORY/WRITING_BIBLE.md` (دستور الأسلوب والنثر).
    - `PROJECT/MULTI_NOVEL_CRAFT_BENCHMARK.md` (دروس الصنعة المستخلصة من LOTM وCradle وReverend Insanity وShadow Slave وLord of Truth).
    - `CHARACTERS/VOICE_AND_HUMANITY_GUIDE.md` (أصوات الشخصيات بلا أسماء، ازدواجية المشاعر، ودهاء الخصوم).
 
-3. **نظام القوة والبطل:**
-   - `POWER_SYSTEM/OVERVIEW.md` (المسارات السبعة الكبرى + الألفات النادرة والدمج الحر + الرتب السبع).
-   - `POWER_SYSTEM/TECHNIQUES/SIGNATURE_TECHNIQUES_CATALOG.md` (التقنيات والنطاقات).
-   - `CHARACTERS/PROTAGONIST/BEN_FILMAR_DEEP_PROFILE.md` (بن فيلمار كبشري شغوف وعنيد يخطئ وينزف ويتعلم — ليس روبوتًا باردًا).
+3. **منظومة القوة المعتمدة (المرحلة 1 و2) والبطل:**
+   - `POWER_SYSTEM/OVERVIEW.md` (البنية الثلاثية: الطاقة + صقل الجسد + القوانين).
+   - `POWER_SYSTEM/ENERGY_STAGES_AND_PILLARS.md` (`6` مراحل + `10` أعمدة طاقة ← `9` أعمدة قوانين).
+   - `POWER_SYSTEM/BODY_REFINEMENT_SYSTEM.md` (`5` مراحل موازية لصقل الجسد).
+   - `POWER_SYSTEM/LAWS_CLASSIFICATION.md` + `SOVEREIGN_LAWS_CANON.md` (`9` قوانين سيادية + فصل النواميس/السنن الكونية).
+   - `POWER_SYSTEM/INSCRIPTIONS_AND_BREAKTHROUGH.md` (نقوش القوانين في الكائنات، الاكتشاف الذاتي والنقوش الجاهزة).
+   - `CHARACTERS/PROTAGONIST/BEN_FILMAR_DEEP_PROFILE.md` (بن فيلمار ولعنته المرتبطة بالمؤسس القديم).
 
 4. **مخطط الأرك الحالي والاستمرارية:**
    - افتح ملف الأرك الحالي من `STORY/ARC_OUTLINE/` (ابدأ بـ `ARC_01_RUST_AND_SHADOW_MARKET.md`).
