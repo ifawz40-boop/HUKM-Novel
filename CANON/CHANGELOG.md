@@ -27,4 +27,8 @@
 - **2026-12-09 (استكمال التدقيق الشامل على بقية المستودع — Repo-Wide Stage 1 Conflict Audit):**
   - وُضعت تنبيهات تعارض صريحة غير هدّامة في `32` ملفًا إضافيًا عبر `POWER_SYSTEM/` و`WORLD/` و`CHARACTERS/` و`STORY/` دون حذف أي نص تاريخي.
   - حُدّثت [`PROJECT/CONTINUE_HERE.md`](../PROJECT/CONTINUE_HERE.md) و[`PROJECT/FILE_AUTHORITY_HIERARCHY.md`](../PROJECT/FILE_AUTHORITY_HIERARCHY.md) لتثبيت أولوية المرحلة الأولى وتعليق كتابة الفصول لحين استكمال المرحلة الثانية والمواءمة، وحُصرت الملفات الـ `34` الموسومة بالتعارض في [`CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md`](POWER_SYSTEM_STAGE1_CONFLICTS.md).
+- **2026-12-09 (إنجاز المرحلة الثانية من منظومة القوة ومواءمة ركائز العالم والشخصيات — `C-042` – `C-045`):**
+  - أُنشئت [`POWER_SYSTEM/ENERGY_STAGES_AND_PILLARS.md`](../POWER_SYSTEM/ENERGY_STAGES_AND_PILLARS.md) (`6` مراحل لنظام الطاقة ومصير الأعمدة التسعة)، و[`POWER_SYSTEM/BODY_REFINEMENT_SYSTEM.md`](../POWER_SYSTEM/BODY_REFINEMENT_SYSTEM.md) (`5` مراحل موازية لصقل الجسد)، و[`POWER_SYSTEM/SOVEREIGN_LAWS_CANON.md`](../POWER_SYSTEM/SOVEREIGN_LAWS_CANON.md) (`9` قوانين سيادية ثابتة).
+  - حُدّثت [`CANON/DECISIONS.md`](DECISIONS.md)، و[`CANON/OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md)، و[`POWER_SYSTEM/OVERVIEW.md`](../POWER_SYSTEM/OVERVIEW.md)، و[`MASTER_NAMING_REGISTRY.md`](../PROJECT/MASTER_NAMING_REGISTRY.md)، وتمت مواءمة [`WORLD/OVERVIEW.md`](../WORLD/OVERVIEW.md)، و[`WORLD/BELTS/01_YOUNG_BELT.md`](../WORLD/BELTS/01_YOUNG_BELT.md)، و[`CHARACTERS/CORE_CAST.md`](../CHARACTERS/CORE_CAST.md)، و[`PROJECT/CONTINUE_HERE.md`](../PROJECT/CONTINUE_HERE.md).
+
 
