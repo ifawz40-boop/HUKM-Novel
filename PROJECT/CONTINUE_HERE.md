@@ -1,22 +1,22 @@
 # نقطة استكمال العمل — CONTINUE HERE
 
-**الحالة الحالية:** **مرحلة التأسيس مُغلقة ومُثبَّتة — جاهز لإنتاج الأركات (`Production Ready + Locked Foundation + Approved Naming Registry`)** — اكتملت بنية العالم والـ`Canon` (`C-001`–`C-034`)، واعتُمد السجل المركزي للأسماء ([MASTER_NAMING_REGISTRY.md](MASTER_NAMING_REGISTRY.md))، واكتملت الفصول `001.md–007.md`؛ ولا توجد أي مشكلات تأسيسية تمنع الإنتاج. أي تفاصيل عالمية غير محسومة (`OPEN-01/02`) تُطوَّر لاحقًا أثناء الكتابة دون تعارض مع الـ`Canon`.
+**الحالة الحالية:** **الأساس البشري المتكامل مُوحّد ومُثبَّت (`UNIFIED HUMAN CULTIVATION FOUNDATION — READY FOR FRESH CHAPTER 001`)**
+**التاريخ:** `2026-12-09`
 
-**الأرك التالي وهدف الإنتاج المباشر:** استكمال **الأرك الأول: «الصدأ وسوق الظل» (`الفصول 008–020`)** بدءًا من **`STORY/CHAPTERS/008.md`** فور صدور الموافقة على البدء.
+- **وضع الفصول السابقة (`STORY/CHAPTERS/001–150.md`):** مسودات قديمة غير معتمدة (`LEGACY / UNAPPROVED DRAFTS`) — ستُعاد كتابة الرواية من جديد بدءًا من **`STORY/CHAPTERS/001.md`** وفق الأساس البشري الجديد ومحرك الصنعة الخماسي.
+- **الأرشيف:** نُقلت التقارير التاريخية الـ `15` القديمة إلى [`PROJECT/ARCHIVE/`](ARCHIVE/) لتبقى المجلدات النشطة نظيفة وخالية من التضارب.
 
-## خطة الإنتاج المتصلة للأرك الأول (`008.md` – `020.md`)
-- **الدفعة أ (`008–010`): كسر الحصار وإخلاء الصفيح** — إنجاز دفعة الـ`15` ختمًا وتفادي طوق الرافعة وصندوق الجد جوليان (`ف8`)، صدمة الدروع المزدوجة في كمين الرافعة وقطع برين للنحاس (`ف9`)، وفك الحصار عبر نحاس ماركوس ونقل مارثا وسارا لأطراف كاليبرا واستلام تذاكر أركس (`ف10`). *نقطة فحص الاستمرارية 1: بعد `010.md` (تسوية الدفعة الأولى + ميزانية + نقل العائلة + بقاء أيام أركس).*
-- **الدفعة ب (`011–015`): بوابة قلعة أركس وقائمة التصفية** — حلبات الجاذبية ومعايرة جود (`ف11–12`)، تقديم إلينا والبروفيسور نادر وتفوق طارق الكيميائي (`ف13`)، ابتكار **سلك الكتم** ونوبة وخزة القاطع تحت مجهر سولاس (`ف14`)، ووضع بن في مجموعة التصفية القتالية (`ف15`). *نقطة فحص الاستمرارية 2: بعد `015.md` (أثر البروتوكول + بذور حلقة الأصل).*
-- **الدفعة ج (`016–020`): جولات الإقصاء وإغلاق الأرك الأول** — تألق كيران المستقل وإصابة بن (`ف16`)، أنسنة فارس (`ف17`)، أول توظيف قتالي للعملة الصدئة (`ف18`)، هزيمة فارس بإنهاك عصبي وقبول بن وكيران في أركس (`ف19`)، ثم إحباط تحرك سيلفر بـ«علامة التوتر» (`S-05`) والعبور إلى **الأرك الثاني** (`ف20`). *نقطة فحص الاستمرارية 3: بعد `020.md` (إقفال الأرك 1 وتحديث السجل المالي والبذور).*
+---
 
-## ما أُنجز مؤخرًا (`2026-12-08`)
-1. **إغلاق التنقيح اللغوي والأسماء (`Final Literary Naming Review`):** اعتماد [MASTER_NAMING_REGISTRY.md](MASTER_NAMING_REGISTRY.md) وتقرير التدقيق [NAMING_AND_TERMINOLOGY_AUDIT.md](NAMING_AND_TERMINOLOGY_AUDIT.md) وحل جميع ملاحظات `Independent Diff Audit` (إعراب، مطابقة نحوية، مسميات إنجليزية، وتوحيد `CONTINUITY_DATABASE.md`).
-2. **اكتمال الفصل السابع (`007.md` — «ظلال الأزقة»):** تجنيد أوريان بعقد `3` أيام، كشف دمغة النقابة الأسبوعية، وتحديث الأرصدة (`78` مع بن + `40` بالمنزل = `118` فضية).
-3. **خطة التطوير الـ`10` ركائز (`18-Step QA`):** [COMPREHENSIVE_UPGRADE_MASTERPLAN.md](COMPREHENSIVE_UPGRADE_MASTERPLAN.md) وتطبيق الترقيات في ملفات الاقتصاد والقوى والحوكمة وأسلوب الكتابة.
+## المراجع الحاكمة للبدء بكتابة الفصل `001` الجديد
+1. **الـ Canon الموحّد:** [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-001`–`C-034`) + [`PROJECT/MASTER_NAMING_REGISTRY.md`](MASTER_NAMING_REGISTRY.md).
+2. **المعمار والإيقاع الكوني المتسارع:** [`STORY/MASTER_STORY_ARCHITECTURE.md`](../STORY/MASTER_STORY_ARCHITECTURE.md) (`الأرك 1: 001–025` ← `الأرك 2: 026–070` بفتح البوابة المدارية ← `الأرك 3: 071–140` صقل القطاع الحديدي ← `الأرك 4–6: 141–520`).
+3. **نظام القوة الهجين:** [`POWER_SYSTEM/OVERVIEW.md`](../POWER_SYSTEM/OVERVIEW.md) + [`POWER_SYSTEM/PATHS/FIVE_PATHS_ENCYCLOPEDIA.md`](../POWER_SYSTEM/PATHS/FIVE_PATHS_ENCYCLOPEDIA.md) + [`POWER_SYSTEM/TECHNIQUES/SIGNATURE_TECHNIQUES_CATALOG.md`](../POWER_SYSTEM/TECHNIQUES/SIGNATURE_TECHNIQUES_CATALOG.md) (**المسارات السبعة الكبرى + الألفات النادرة والدمج الحر + النطاقات**).
+4. **صوت البشر والبطل الحي:** [`CHARACTERS/PROTAGONIST/BEN_FILMAR_DEEP_PROFILE.md`](../CHARACTERS/PROTAGONIST/BEN_FILMAR_DEEP_PROFILE.md) + [`CHARACTERS/VOICE_AND_HUMANITY_GUIDE.md`](../CHARACTERS/VOICE_AND_HUMANITY_GUIDE.md) + [`PROJECT/MULTI_NOVEL_CRAFT_BENCHMARK.md`](MULTI_NOVEL_CRAFT_BENCHMARK.md).
+5. **دليل الكتابة والتحقق:** [`STORY/WRITING_BIBLE.md`](../STORY/WRITING_BIBLE.md) + [`STORY/AI_WRITING_HANDOFF/MASTER_WRITING_PROMPT.md`](../STORY/AI_WRITING_HANDOFF/MASTER_WRITING_PROMPT.md) + [`STORY/AI_WRITING_HANDOFF/CHAPTER_QA_CHECKLIST.md`](../STORY/AI_WRITING_HANDOFF/CHAPTER_QA_CHECKLIST.md).
+6. **مخطط الأرك الأول:** [`STORY/ARC_OUTLINE/ARC_01_RUST_AND_SHADOW_MARKET.md`](../STORY/ARC_OUTLINE/ARC_01_RUST_AND_SHADOW_MARKET.md) (شرارة **مسار الميزان** و**قيد فيلمار** في الفصل `001` وسط همّ دواء مارثا وخبز الصفيح).
 
-## مراجع الاستئناف الأساسية قبل كتابة `008.md`
-- [FINAL_PRODUCTION_BLUEPRINT.md](FINAL_PRODUCTION_BLUEPRINT.md)
-- [MASTER_NAMING_REGISTRY.md](MASTER_NAMING_REGISTRY.md)
-- [CONTINUITY_DATABASE.md](../STORY/CONTINUITY/CONTINUITY_DATABASE.md)
-- [FIRST_20_CHAPTERS_DETAILED.md](../STORY/ARC_OUTLINE/FIRST_20_CHAPTERS_DETAILED.md)
-- [DECISIONS.md](../CANON/DECISIONS.md) (`C-001`–`C-034`)
+---
+
+## الخطوة التنفيذية التالية
+كتابة **الفصل الأول الجديد (`STORY/CHAPTERS/001.md`)** بنثر عربي بشري خالص (`Zero Bold Prose`، اختبار الصوت بلا أسماء، تأريض يومي بالخبز والدواء والمطر، وشرارة استيقاظ **قيد فيلمار** و**مسار الميزان** منذ المشاهد الأولى).
