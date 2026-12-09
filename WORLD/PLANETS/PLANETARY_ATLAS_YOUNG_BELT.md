@@ -1,5 +1,8 @@
 # أطلس كواكب ومحطات الحزام اليافع — Young Belt Planetary Atlas (Pillar 3a)
 
+> [!WARNING]
+> **تنبيه تعارض مع المرحلة الأولى (`STAGE 1 CANON AUDIT`):** يحتوي هذا الملف على تصورات أقدم تتعارض مع قرارات المؤلف المعتمدة (`C-035`–`C-041` — **التعارض #7 (بنية القوى والإمبراطوريات في الحزام اليافع)**). المحتوى محفوظ تاريخيًا دون حذف ولا يُعمل بالأجزاء المتعارضة منه قبل المواءمة؛ راجع [`DECISIONS.md`](../../CANON/DECISIONS.md) و[`POWER_SYSTEM_STAGE1_CONFLICTS.md`](../../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md).
+
 **الحالة:** `CANON / FOUNDATIONAL` (ملحق تفصيلي لـ [SIRIS_ENCYCLOPEDIA.md](SIRIS_ENCYCLOPEDIA.md) و[GALACTIC_GEOGRAPHY_MAP.md](../SECTORS/GALACTIC_GEOGRAPHY_MAP.md))
 
 ---

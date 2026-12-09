@@ -15,8 +15,10 @@
 
 ### المستوى الأول (`Tier 1`): `Canon Authority`
 المصدر الأعلى للحقائق والقواعد المعتمدة؛ لا يجوز لأي مخطط أو بطاقة أو تقرير تجاوزها:
-- [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-001`–`C-034` و`REJECTED-01`–`04`)
+- [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-001`–`C-041` و`REJECTED-01`–`04`؛ مع أولوية `C-035`–`C-041` في أي تعارض)
+- [`CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md`](../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md) *(سجل التعارضات المرجعي للمرحلة الأولى)*
 - [`CANON/CANON_RULES.md`](../CANON/CANON_RULES.md) و[`CANON/OPEN_QUESTIONS.md`](../CANON/OPEN_QUESTIONS.md)
+- [`POWER_SYSTEM/OVERVIEW.md`](../POWER_SYSTEM/OVERVIEW.md) و[`POWER_SYSTEM/LAWS_CLASSIFICATION.md`](../POWER_SYSTEM/LAWS_CLASSIFICATION.md) و[`POWER_SYSTEM/INSCRIPTIONS_AND_BREAKTHROUGH.md`](../POWER_SYSTEM/INSCRIPTIONS_AND_BREAKTHROUGH.md)
 - [`PROJECT/MASTER_NAMING_REGISTRY.md`](MASTER_NAMING_REGISTRY.md) *(المرجع الأعلى للأسماء والمصطلحات المعتمدة والمهملة)*
 
 ### المستوى الثاني (`Tier 2`): `Master Architecture`

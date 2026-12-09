@@ -1,5 +1,8 @@
 # الموسوعة التفصيلية للمسارات السبعة الكبرى والألفات النادرة — Seven Great Paths & Free Fusion Bible
 
+> [!WARNING]
+> **تنبيه تعارض مع المرحلة الأولى (`STAGE 1 CANON AUDIT`):** يحتوي هذا الملف على تصورات أقدم تتعارض مع قرارات المؤلف المعتمدة (`C-035`–`C-041` — **التعارضات #1 و#2 و#3 (المسارات السبعة والرتب العشرية واستخدام لفظ السنن)**). المحتوى محفوظ تاريخيًا دون حذف ولا يُعمل بالأجزاء المتعارضة منه قبل المواءمة؛ راجع [`DECISIONS.md`](../../CANON/DECISIONS.md) و[`POWER_SYSTEM_STAGE1_CONFLICTS.md`](../../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md).
+
 **الحالة:** `CANON / FOUNDATIONAL (UNIFIED HYBRID SYSTEM)` (`C-006`, `C-011`, `C-012`, `C-027`)
 **المرجع الأعلى:** [`POWER_SYSTEM/OVERVIEW.md`](../OVERVIEW.md) | [`SIGNATURE_TECHNIQUES_CATALOG.md`](../TECHNIQUES/SIGNATURE_TECHNIQUES_CATALOG.md)
 *(يُحفظ اسم الملف الحالي حفاظًا على الروابط الداخلية، ومحتواه معتمد وموحّد وفق نظام المسارات السبعة الكبرى + الألفات النادرة والدمج الحر).*

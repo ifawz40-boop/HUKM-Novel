@@ -1,22 +1,19 @@
 # نقطة استكمال العمل — CONTINUE HERE
 
-**الحالة الحالية:** **الأساس البشري المتكامل مُوحّد ومُثبَّت (`UNIFIED HUMAN CULTIVATION FOUNDATION — READY FOR FRESH CHAPTER 001`)**
+**الحالة الحالية:** **المرحلة الأولى من تثبيت منظومة القوة ولعنة بن فيلمار (`STAGE 1 CANON: C-035..C-041`) — بانتظار استكمال المراحل التالية ومواءمة العالم قبل الكتابة**
 **التاريخ:** `2026-12-09`
 
-- **وضع الفصول السابقة (`STORY/CHAPTERS/001–150.md`):** مسودات قديمة غير معتمدة (`LEGACY / UNAPPROVED DRAFTS`) — ستُعاد كتابة الرواية من جديد بدءًا من **`STORY/CHAPTERS/001.md`** وفق الأساس البشري الجديد ومحرك الصنعة الخماسي.
-- **الأرشيف:** نُقلت التقارير التاريخية الـ `15` القديمة إلى [`PROJECT/ARCHIVE/`](ARCHIVE/) لتبقى المجلدات النشطة نظيفة وخالية من التضارب.
+- **وضع التأسيس القديم:** ملفات `POWER_SYSTEM/` الفرعية، و`WORLD/`، و`STORY/`، و`CHARACTERS/` محفوظة دون حذف، لكنها تحمل **تعارضات مسجلة** مع قرارات المرحلة الأولى الأحدث (`C-035`–`C-041`)؛ لذا **يُعلّق بدء كتابة الفصل `001`** مؤقتًا حتى يكتمل تصميم منظومة القوة (صقل الجسد، بقية مراحل الطاقة، القوانين السيادية) وتُحسم التعارضات في [`CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md`](../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md).
 
 ---
 
-## المراجع الحاكمة للبدء بكتابة الفصل `001` الجديد
-1. **الـ Canon الموحّد:** [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-001`–`C-034`) + [`PROJECT/MASTER_NAMING_REGISTRY.md`](MASTER_NAMING_REGISTRY.md).
-2. **المعمار والإيقاع الكوني المتسارع:** [`STORY/MASTER_STORY_ARCHITECTURE.md`](../STORY/MASTER_STORY_ARCHITECTURE.md) (`الأرك 1: 001–025` ← `الأرك 2: 026–070` بفتح البوابة المدارية ← `الأرك 3: 071–140` صقل القطاع الحديدي ← `الأرك 4–6: 141–520`).
-3. **نظام القوة الهجين:** [`POWER_SYSTEM/OVERVIEW.md`](../POWER_SYSTEM/OVERVIEW.md) + [`POWER_SYSTEM/PATHS/FIVE_PATHS_ENCYCLOPEDIA.md`](../POWER_SYSTEM/PATHS/FIVE_PATHS_ENCYCLOPEDIA.md) + [`POWER_SYSTEM/TECHNIQUES/SIGNATURE_TECHNIQUES_CATALOG.md`](../POWER_SYSTEM/TECHNIQUES/SIGNATURE_TECHNIQUES_CATALOG.md) (**المسارات السبعة الكبرى + الألفات النادرة والدمج الحر + النطاقات**).
-4. **صوت البشر والبطل الحي:** [`CHARACTERS/PROTAGONIST/BEN_FILMAR_DEEP_PROFILE.md`](../CHARACTERS/PROTAGONIST/BEN_FILMAR_DEEP_PROFILE.md) + [`CHARACTERS/VOICE_AND_HUMANITY_GUIDE.md`](../CHARACTERS/VOICE_AND_HUMANITY_GUIDE.md) + [`PROJECT/MULTI_NOVEL_CRAFT_BENCHMARK.md`](MULTI_NOVEL_CRAFT_BENCHMARK.md).
-5. **دليل الكتابة والتحقق:** [`STORY/WRITING_BIBLE.md`](../STORY/WRITING_BIBLE.md) + [`STORY/AI_WRITING_HANDOFF/MASTER_WRITING_PROMPT.md`](../STORY/AI_WRITING_HANDOFF/MASTER_WRITING_PROMPT.md) + [`STORY/AI_WRITING_HANDOFF/CHAPTER_QA_CHECKLIST.md`](../STORY/AI_WRITING_HANDOFF/CHAPTER_QA_CHECKLIST.md).
-6. **مخطط الأرك الأول:** [`STORY/ARC_OUTLINE/ARC_01_RUST_AND_SHADOW_MARKET.md`](../STORY/ARC_OUTLINE/ARC_01_RUST_AND_SHADOW_MARKET.md) (شرارة **مسار الميزان** و**قيد فيلمار** في الفصل `001` وسط همّ دواء مارثا وخبز الصفيح).
+## المراجع الحاكمة المعتمدة الآن (المرحلة الأولى)
+1. **الـ Canon الموحّد وسجل التعارضات:** [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-035`–`C-041`) + [`CANON/OPEN_QUESTIONS.md`](../CANON/OPEN_QUESTIONS.md) (`OPEN-06`–`OPEN-10`) + [`CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md`](../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md).
+2. **منظومة القوة (المرحلة الأولى فقط):** [`POWER_SYSTEM/OVERVIEW.md`](../POWER_SYSTEM/OVERVIEW.md) + [`POWER_SYSTEM/LAWS_CLASSIFICATION.md`](../POWER_SYSTEM/LAWS_CLASSIFICATION.md) + [`POWER_SYSTEM/INSCRIPTIONS_AND_BREAKTHROUGH.md`](../POWER_SYSTEM/INSCRIPTIONS_AND_BREAKTHROUGH.md).
+3. **ملف بن فيلمار واللعنة والمؤسس القديم:** [`CHARACTERS/PROTAGONIST/BEN_FILMAR_DEEP_PROFILE.md`](../CHARACTERS/PROTAGONIST/BEN_FILMAR_DEEP_PROFILE.md) (القسم `4`).
+4. **سجل المصطلحات المعتمد:** [`PROJECT/MASTER_NAMING_REGISTRY.md`](MASTER_NAMING_REGISTRY.md) (القسم `5`).
 
 ---
 
 ## الخطوة التنفيذية التالية
-كتابة **الفصل الأول الجديد (`STORY/CHAPTERS/001.md`)** بنثر عربي بشري خالص (`Zero Bold Prose`، اختبار الصوت بلا أسماء، تأريض يومي بالخبز والدواء والمطر، وشرارة استيقاظ **قيد فيلمار** و**مسار الميزان** منذ المشاهد الأولى).
+استكمال تصميم **المرحلة الثانية** مع المؤلف (نظام صقل الجسد، بقية مراحل نظام الطاقة ومصير الأعمدة التسعة، القوانين السيادية، وحسم التعارضات المعلقة في `POWER_SYSTEM_STAGE1_CONFLICTS.md`) قبل مواءمة ملفات العالم والبدء في المعمار التفصيلي والفصول.

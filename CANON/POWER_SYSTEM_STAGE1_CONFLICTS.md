@@ -58,3 +58,47 @@
 4. **موقف `REJECTED-04` وتجديد حدود الاستلهام من *Lord of Truth*:** تحديد قائمة المصطلحات المحظورة بدقة بعد اعتماد نظام القوانين ودورات المنافسات الكونية.
 5. **المجلد غير المتتبّع `WORLD_GENESIS/`:** يحتوي المستودع حاليًا على مجلد محلي غير متتبّع (`WORLD_GENESIS/`) من جلسة تأسيس عامة سابقة؛ بقي دون حذف ودون دفع لـ GitHub التزامًا بقواعد المهمة، ويحتاج قرارًا من المؤلف بحذفه أو أرشفته.
 6. **بدء المرحلة الثانية من التأسيس (`OPEN-06`–`OPEN-10`):** تحديد مواعيد تصميم: (أ) بقية مراحل نظام الطاقة ومصير الأعمدة التسعة، (ب) نظام صقل الجسد، (ج) عدد القوانين السيادية وأسمائها والآلية الجوهرية للظواهر.
+
+---
+
+## ثالثًا: مصفوفة الحصر الشاملة للملفات الموسومة بالتعارض عبر المستودع (`34` ملفًا)
+وُضعت تنبيهات تعارض صريحة (`> [!WARNING]`) في أعلى جميع الملفات التالية دون حذف نصوصها التاريخية، مع تحديث [`PROJECT/CONTINUE_HERE.md`](../PROJECT/CONTINUE_HERE.md) و[`PROJECT/FILE_AUTHORITY_HIERARCHY.md`](../PROJECT/FILE_AUTHORITY_HIERARCHY.md) لتعليق الكتابة لحين استكمال المرحلة الثانية والمواءمة:
+
+1. **قطاع `POWER_SYSTEM/` (`10` ملفات فرعية):**
+   - `PHILOSOPHY/SUNAN_AND_CONSCIOUSNESS_LAWS.md` (`#1, #3, #5`)
+   - `PATHS/FIVE_PATHS_ENCYCLOPEDIA.md` (`#1, #2, #3`)
+   - `RANKS/RANKS_DEEP_DIVE.md` (`#2, #3`)
+   - `CALIBRATION_AND_ARTIFACTS.md` (`#2, #4`)
+   - `LIMITATIONS/FAST_PATHS_AND_TRADEOFFS.md` (`#1, #2, #3`)
+   - `ENGINEERING/ENGINEERING_AND_MATRICES.md` (`#2, #4`)
+   - `TECHNIQUES/SIGNATURE_TECHNIQUES_CATALOG.md` (`#1, #2, #3`)
+   - `DISCIPLINES/SPECIALIZATIONS_AND_SCHOOLS.md` (`#1, #2, #3`)
+   - `COUNTERMEASURES/TACTICS_AND_COUNTERS.md` (`#1, #4`)
+   - `COUNTERMEASURES/COMBAT_DESIGN_SYSTEM.md` (`#1, #2`)
+2. **قطاع `WORLD/` (`15` ملفًا):**
+   - `WORLD/OVERVIEW.md` (`#3, #6, #7`)
+   - `WORLD/PLANET_SIRIS.md` (`#4, #6`)
+   - `PLANETS/SIRIS_ENCYCLOPEDIA.md` (`#4, #6, #7`)
+   - `PLANETS/PLANETARY_ATLAS_YOUNG_BELT.md` (`#7`)
+   - `PLANETS/PLANETARY_ATLAS_MIDDLE_AND_ANCIENT.md` (`#3, #6`)
+   - `BELTS/THREE_BELTS_ATLAS.md` (`#2, #6, #7`)
+   - `BELTS/01_YOUNG_BELT.md` (`#2, #6, #7`)
+   - `BELTS/02_MIDDLE_BELT.md` (`#2, #7`)
+   - `BELTS/03_ANCIENT_BELT.md` (`#2, #3, #5, #6`)
+   - `COSMOLOGY/THE_GREAT_VEIL_MATRIX.md` (`#2, #3, #6`)
+   - `COSMOLOGY/UNIVERSE_AND_VEIL_MATRIX.md` (`#3, #6`)
+   - `COSMOLOGY/ANCHOR_STATIONS_AND_DISMANTLERS.md` (`#2, #3, #6`)
+   - `HISTORY/COSMIC_TIMELINE.md` (`#5, #6`)
+   - `HISTORY/GREAT_HISTORICAL_EVENTS.md` (`#3, #5, #6`)
+   - `CIVILIZATIONS/NON_HUMAN_SPECIES_BIBLE.md` (`#1, #2, #3, #6`)
+3. **قطاعات `CHARACTERS/` و`STORY/` (`9` ملفات):**
+   - `CHARACTERS/BEN_FILMAR.md` (`#1, #5`)
+   - `CHARACTERS/CORE_CAST.md` (`#4, #5`)
+   - `CHARACTERS/ANTAGONISTS/ANTAGONISTS_AND_RIVALS.md` (`#2, #4`)
+   - `STORY/MASTER_STORY_ARCHITECTURE.md` (`#1–#7`)
+   - `STORY/AI_WRITING_HANDOFF/START_HERE.md` (`#1, #2, #5`)
+   - `STORY/ARC_OUTLINE/ARC_01_RUST_AND_SHADOW_MARKET.md` (`#1, #2, #4, #5`)
+   - `STORY/ARC_OUTLINE/ARC_03_IRON_SECTOR_UNIFICATION.md` (`#1, #2, #6, #7`)
+   - `STORY/SEEDS_AND_ECHOES/MYSTERIES_AND_SUBPLOTS_BIBLE.md` (`#5, #6`)
+   - `STORY/SEEDS_AND_ECHOES/SEEDS_REGISTRY.md` (`#4, #5, #6`)
+

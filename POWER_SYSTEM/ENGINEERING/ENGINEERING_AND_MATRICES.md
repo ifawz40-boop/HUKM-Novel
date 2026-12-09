@@ -1,5 +1,8 @@
 # موسوعة الهندسة والمصفوفات والتقنيات — Engineering & Matrices Deep Bible
 
+> [!WARNING]
+> **تنبيه تعارض مع المرحلة الأولى (`STAGE 1 CANON AUDIT`):** يحتوي هذا الملف على تصورات أقدم تتعارض مع قرارات المؤلف المعتمدة (`C-035`–`C-041` — **التعارضان #2 و#4 (الأختام النحاسية الخارجية والرتب العشرية)**). المحتوى محفوظ تاريخيًا دون حذف ولا يُعمل بالأجزاء المتعارضة منه قبل المواءمة؛ راجع [`DECISIONS.md`](../../CANON/DECISIONS.md) و[`POWER_SYSTEM_STAGE1_CONFLICTS.md`](../../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md).
+
 **الحالة:** `CANON / FOUNDATIONAL` (`C-020`, `C-022`, `C-032`)
 
 ---

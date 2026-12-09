@@ -1,5 +1,8 @@
 # الأرك الثالث: «توحيد القطاع الحديدي وبوابة المتوسط» — Arc 03 Master Blueprint (`071–140`)
 
+> [!WARNING]
+> **تنبيه تعارض مع المرحلة الأولى (`STAGE 1 CANON AUDIT`):** يحتوي هذا الملف على تصورات أقدم تتعارض مع قرارات المؤلف المعتمدة (`C-035`–`C-041` — **التعارضات #1 و#2 و#6 و#7 (الرتب وبنية اليافع ومصفوفة الحجب)**). المحتوى محفوظ تاريخيًا دون حذف ولا يُعمل بالأجزاء المتعارضة منه قبل المواءمة؛ راجع [`DECISIONS.md`](../../CANON/DECISIONS.md) و[`POWER_SYSTEM_STAGE1_CONFLICTS.md`](../../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md).
+
 **الحالة:** `CANON / PLANNED ARCHITECTURE` | **النطاق:** الفصول `071–140` (`70` فصلًا عبر كتل صقل كوكبية متسارعة).
 **المرجع الأعلى:** [`MASTER_STORY_ARCHITECTURE.md`](../MASTER_STORY_ARCHITECTURE.md) | **السابق:** [`ARC_02_CITADEL_AND_CALIBRA.md`](ARC_02_CITADEL_AND_CALIBRA.md)
 

@@ -1,5 +1,8 @@
 # الأرك الأول: «الصدأ وسوق الظل» — Arc 01 Master Blueprint (`001–025`)
 
+> [!WARNING]
+> **تنبيه تعارض مع المرحلة الأولى (`STAGE 1 CANON AUDIT`):** يحتوي هذا الملف على تصورات أقدم تتعارض مع قرارات المؤلف المعتمدة (`C-035`–`C-041` — **التعارضات #1 و#2 و#4 و#5 (شرارة مسار الميزان وقيد فيلمار والأختام)**). المحتوى محفوظ تاريخيًا دون حذف ولا يُعمل بالأجزاء المتعارضة منه قبل المواءمة؛ راجع [`DECISIONS.md`](../../CANON/DECISIONS.md) و[`POWER_SYSTEM_STAGE1_CONFLICTS.md`](../../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md).
+
 **الحالة:** `CANON / ACTIVE PRODUCTION ARC (REBUILT HUMAN CULTIVATION FOUNDATION)` | **النطاق:** الفصول `001–025` (الفصول السابقة في `STORY/CHAPTERS/` مسودات قديمة غير معتمدة — ستُكتب الرواية من جديد بدءًا من الفصل `001` وفق هذا المخطط ومحرك الصنعة الخماسي).
 **المرجع الأعلى:** [`MASTER_STORY_ARCHITECTURE.md`](../MASTER_STORY_ARCHITECTURE.md) | [`POWER_SYSTEM/OVERVIEW.md`](../../POWER_SYSTEM/OVERVIEW.md) | [`CHARACTERS/VOICE_AND_HUMANITY_GUIDE.md`](../../CHARACTERS/VOICE_AND_HUMANITY_GUIDE.md)
 

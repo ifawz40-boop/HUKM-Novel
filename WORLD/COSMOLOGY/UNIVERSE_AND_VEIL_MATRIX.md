@@ -1,5 +1,8 @@
 # الكوسمولوجيا ومصفوفة الحجب الكبرى — Universe Hierarchy & The Great Veil Matrix
 
+> [!WARNING]
+> **تنبيه تعارض مع المرحلة الأولى (`STAGE 1 CANON AUDIT`):** يحتوي هذا الملف على تصورات أقدم تتعارض مع قرارات المؤلف المعتمدة (`C-035`–`C-041` — **التعارضان #3 و#6 (السنن وتاريخ عزل الكون)**). المحتوى محفوظ تاريخيًا دون حذف ولا يُعمل بالأجزاء المتعارضة منه قبل المواءمة؛ راجع [`DECISIONS.md`](../../CANON/DECISIONS.md) و[`POWER_SYSTEM_STAGE1_CONFLICTS.md`](../../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md).
+
 **الحالة:** `FOUNDATIONAL` (متوافق مع `C-007`, `C-011`, `C-028`)
 
 ---
