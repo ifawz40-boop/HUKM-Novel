@@ -1,7 +1,7 @@
 # النقوش وآلية نقشها والاختراق — Inscriptions & Breakthrough (`Stage 1 Canon`)
 
 **الحالة:** `CANON (STAGE 1)` | **التاريخ:** `2026-12-09`  
-**المرجع الأعلى:** [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-036`, `C-038`, `C-039`) | [`POWER_SYSTEM/OVERVIEW.md`](OVERVIEW.md)
+**المرجع الأعلى:** [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-036`, `C-038`, `C-039`, `C-046`) | [`POWER_SYSTEM/OVERVIEW.md`](OVERVIEW.md)
 
 ---
 
