@@ -1,6 +1,6 @@
 # المعمار القصصي الشامل لرواية «لعنة فيلمار» — Master Story Architecture (`HUKM`)
 
-**الحالة:** `CANON / MASTER ARCHITECTURE (RECONCILED WITH STAGE 1 & 2: C-035..C-045)` | **التاريخ:** `2026-12-09`
+**الحالة:** `CANON / MASTER ARCHITECTURE (RECONCILED WITH C-035..C-046)` | **التاريخ:** `2026-12-09`
 **حالة الفصول السابقة:** كل ما كُتب قبل مسار إعادة الكتابة الحالي، بما في ذلك المسودات القديمة للفصول `001–150` والملفات التابعة لها، هو `LEGACY / HISTORICAL / UNAPPROVED` ومحفوظ للرجوع التاريخي فقط؛ لا يُعامل كأحداث وقعت في النسخة المعتمدة ولا تُنقل استمراريته تلقائيًا. **بداية الرواية المعتمدة الجديدة:** الفصل `STORY/CHAPTERS/001.md` («الدواء والصدأ») هو الفصل الأول والوحيد المعتمد حتى `2026-12-10`، وقد اعتمده المؤلف كما هو دون تعديل. يبدأ خط الرواية الجديد من هذا الفصل، وأي فصل تالٍ يجب أن يستكمل أحداثه وحده.
 **الغرض:** المرجع المعماري الأعلى الموحّد لهوية الرواية، وفلسفتها، ومحركها الأدبي، وهيكلة أركاتها الستة الكبرى؛ يعمل تحت هرمية السلطة الرسمية في [`PROJECT/FILE_AUTHORITY_HIERARCHY.md`](../PROJECT/FILE_AUTHORITY_HIERARCHY.md).
 
@@ -8,7 +8,7 @@
 
 ## 1. هرمية المصدر الوحيد للحقيقة (`Single-Source-of-Truth Hierarchy`)
 
-1. **المستوى 1 (`Canon Authority`):** [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-001`–`C-045`) + [`PROJECT/MASTER_NAMING_REGISTRY.md`](../PROJECT/MASTER_NAMING_REGISTRY.md).
+1. **المستوى 1 (`Canon Authority`):** [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-001`–`C-046`) + [`PROJECT/MASTER_NAMING_REGISTRY.md`](../PROJECT/MASTER_NAMING_REGISTRY.md).
 2. **المستوى 2 (`Master Architecture & Craft Engine`):** [`STORY/MASTER_STORY_ARCHITECTURE.md`](MASTER_STORY_ARCHITECTURE.md) + [`STORY/WRITING_BIBLE.md`](WRITING_BIBLE.md) + [`CHARACTERS/VOICE_AND_HUMANITY_GUIDE.md`](../CHARACTERS/VOICE_AND_HUMANITY_GUIDE.md) + [`PROJECT/MULTI_NOVEL_CRAFT_BENCHMARK.md`](../PROJECT/MULTI_NOVEL_CRAFT_BENCHMARK.md).
 3. **المستوى 3 (`Power System — Stage 1 & 2`):** [`POWER_SYSTEM/OVERVIEW.md`](../POWER_SYSTEM/OVERVIEW.md) + [`ENERGY_STAGES_AND_PILLARS.md`](../POWER_SYSTEM/ENERGY_STAGES_AND_PILLARS.md) + [`BODY_REFINEMENT_SYSTEM.md`](../POWER_SYSTEM/BODY_REFINEMENT_SYSTEM.md) + [`LAWS_CLASSIFICATION.md`](../POWER_SYSTEM/LAWS_CLASSIFICATION.md) + [`SOVEREIGN_LAWS_CANON.md`](../POWER_SYSTEM/SOVEREIGN_LAWS_CANON.md) + [`INSCRIPTIONS_AND_BREAKTHROUGH.md`](../POWER_SYSTEM/INSCRIPTIONS_AND_BREAKTHROUGH.md).
 4. **المستوى 4 (`Arc Dossiers`):** ملفات الأركات الرسمية الستة [`ARC_01`–`ARC_06`](ARC_OUTLINE/ARC_01_RUST_AND_SHADOW_MARKET.md).
