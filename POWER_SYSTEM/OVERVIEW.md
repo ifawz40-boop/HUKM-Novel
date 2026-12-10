@@ -1,7 +1,7 @@
-# نظرة عامة على منظومة القوة — Stage 1 & 2 Foundation (`C-035` – `C-044`)
+# نظرة عامة على منظومة القوة — Stage 1 & 2 Foundation (`C-035` – `C-046`)
 
 **الحالة:** `CANON (STAGE 1 & STAGE 2 COMPLETE)` | **آخر تحديث:** `2026-12-09`  
-**المرجع الأعلى:** [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-035`–`C-044`) | **سجل التعارضات:** [`CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md`](../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md)  
+**المرجع الأعلى:** [`CANON/DECISIONS.md`](../CANON/DECISIONS.md) (`C-035`–`C-046`) | **سجل التعارضات:** [`CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md`](../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md)  
 **المستندات التخصصية المعتمدة:** [`ENERGY_STAGES_AND_PILLARS.md`](ENERGY_STAGES_AND_PILLARS.md) | [`BODY_REFINEMENT_SYSTEM.md`](BODY_REFINEMENT_SYSTEM.md) | [`LAWS_CLASSIFICATION.md`](LAWS_CLASSIFICATION.md) | [`SOVEREIGN_LAWS_CANON.md`](SOVEREIGN_LAWS_CANON.md) | [`INSCRIPTIONS_AND_BREAKTHROUGH.md`](INSCRIPTIONS_AND_BREAKTHROUGH.md)
 
 > **تنبيه معماري مهم:** هذا المستند والمستندات التخصصية الخمسة المرتبطة به تمثل **المرجع المعتمد الوحيد لمنظومة القوة** (`المرحلة الأولى + المرحلة الثانية`). التصورات السابقة القائمة على «نظام واحد بسبعة مسارات كبرى ورتب عشرية `1–61+`» محفوظة تاريخيًا في الملفات الفرعية دون حذف، وموثقة في [`POWER_SYSTEM_STAGE1_CONFLICTS.md`](../CANON/POWER_SYSTEM_STAGE1_CONFLICTS.md).
